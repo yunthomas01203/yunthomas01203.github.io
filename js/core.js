@@ -7,27 +7,47 @@
   /* ---------- 콘텐츠 등록 ---------- */
   const lines = (s) => (s || '').split('\n').map((x) => x.trim()).filter(Boolean);
   LL.course = (c) => { LL.courses[c.id] = Object.assign({ lessons: [], byId: {} }, c); };
+  const parse = (R, l) => {
+    l.items = lines(l.items).map((x) => {
+      const p = x.split('|');
+      return R ? { t: p[0], r: p[1] || '', k: p[2] || '', ex: p[3] || '', exk: p[4] || '' }
+               : { t: p[0], r: '', k: p[1] || '', ex: p[2] || '', exk: p[3] || '' };
+    });
+    l.ex = lines(l.ex).map((x) => {
+      const p = x.split('|');
+      return R ? { t: p[0], r: p[1] || '', k: p[2] || '', n: p[3] || '' }
+               : { t: p[0], r: '', k: p[1] || '', n: p[2] || '' };
+    });
+    l.quiz = lines(l.quiz).map((x) => {
+      const [m, why] = x.split('>>');
+      const p = m.split('|').map((s) => s.trim());
+      return { q: p[0], a: p[1], w: p.slice(2), why: (why || '').trim() };
+    });
+    return l;
+  };
   LL.add = (lang, arr) => {
     const c = LL.courses[lang];
     const R = !!c.hasReading;
     arr.forEach((l) => {
-      l.items = lines(l.items).map((x) => {
-        const p = x.split('|');
-        return R ? { t: p[0], r: p[1] || '', k: p[2] || '', ex: p[3] || '', exk: p[4] || '' }
-                 : { t: p[0], r: '', k: p[1] || '', ex: p[2] || '', exk: p[3] || '' };
-      });
-      l.ex = lines(l.ex).map((x) => {
-        const p = x.split('|');
-        return R ? { t: p[0], r: p[1] || '', k: p[2] || '', n: p[3] || '' }
-                 : { t: p[0], r: '', k: p[1] || '', n: p[2] || '' };
-      });
-      l.quiz = lines(l.quiz).map((x) => {
-        const [m, why] = x.split('>>');
-        const p = m.split('|').map((s) => s.trim());
-        return { q: p[0], a: p[1], w: p.slice(2), why: (why || '').trim() };
-      });
+      parse(R, l);
       c.lessons.push(l);
       c.byId[l.id] = l;
+    });
+  };
+  /* 기존 과 보완: body·sub·title은 교체, items·ex·quiz는 뒤에 덧붙임 */
+  LL.revMissing = [];
+  LL.revise = (lang, arr) => {
+    const c = LL.courses[lang];
+    const R = !!c.hasReading;
+    arr.forEach((r) => {
+      const l = c.byId[r.id];
+      if (!l) { LL.revMissing.push(lang + ':' + r.id); return; }
+      ['body', 'sub', 'title'].forEach((k) => { if (r[k] != null) l[k] = r[k]; });
+      const add = parse(R, { items: r.items, ex: r.ex, quiz: r.quiz });
+      const uniq = (old, nw, key) => { const seen = new Set(old.map(key)); return old.concat(nw.filter((x) => !seen.has(key(x)) && seen.add(key(x)))); };
+      l.items = uniq(l.items, add.items, (x) => x.t);
+      l.ex = uniq(l.ex, add.ex, (x) => x.t);
+      l.quiz = uniq(l.quiz, add.quiz, (x) => x.q);
     });
   };
   /* 단원(u)과 순서(o) 지정: LL.meta('ja', { 과id: ['단원 이름', 순서] }) */
