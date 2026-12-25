@@ -1,11 +1,16 @@
 /* 오프라인 지원: 네트워크 우선, 실패 시 캐시 */
-const CACHE = 'lingua-v103';
-const FILES = ['./', 'index.html', 'css/app.css', 'js/core.js', 'js/app.js', 'js/sync.js', 'firebase-config.js', 'content/en1.js', 'content/en2.js', 'content/en3.js', 'content/en4.js', 'content/en5.js', 'content/en6.js', 'content/en7.js', 'content/en8.js', 'content/en9.js', 'content/en10.js', 'content/en11.js', 'content/en12.js', 'content/en13.js', 'content/en14.js', 'content/en15.js', 'content/en16.js', 'content/en17.js', 'content/en18.js', 'content/en19.js', 'content/en20.js', 'content/en21.js', 'content/en22.js', 'content/en23.js', 'content/en24.js', 'content/en25.js', 'content/en26.js', 'content/en27.js', 'content/en28.js', 'content/en29.js', 'content/en30.js', 'content/ja1.js', 'content/ja2.js', 'content/ja3.js', 'content/ja4.js', 'content/ja5.js', 'content/ja6.js', 'content/ja7.js', 'content/ja8.js', 'content/ja9.js', 'content/ja10.js', 'content/ja11.js', 'content/ja12.js', 'content/ja13.js', 'content/ja14.js', 'content/ja15.js', 'content/ja16.js', 'content/ja17.js', 'content/ja18.js', 'content/ja19.js', 'content/ja20.js', 'content/ja21.js', 'content/ja22.js', 'content/ja23.js', 'content/ja24.js', 'content/ja25.js', 'content/ja26.js', 'content/ja27.js', 'content/ja28.js', 'content/zh1.js', 'content/zh2.js', 'content/zh3.js', 'content/zh4.js', 'content/zh5.js', 'content/zh6.js', 'content/zh7.js', 'content/zh8.js', 'content/zh9.js', 'content/zh10.js', 'content/zh11.js', 'content/zh12.js', 'content/zh13.js', 'content/zh14.js', 'content/zh15.js', 'content/zh16.js', 'content/zh17.js', 'content/zh18.js', 'content/zh19.js', 'content/zh20.js', 'content/zh21.js', 'content/zh22.js', 'content/zh23.js', 'content/zh24.js', 'content/es1.js', 'content/es2.js', 'content/es3.js', 'content/es4.js', 'content/es5.js', 'content/es6.js', 'content/es7.js', 'content/es8.js', 'content/es9.js', 'content/es10.js', 'content/es11.js', 'content/es12.js', 'content/es13.js', 'content/es14.js', 'content/es15.js', 'content/es16.js', 'content/es17.js', 'content/es18.js', 'content/es19.js', 'content/es20.js', 'content/es21.js', 'content/es22.js', 'content/es23.js', 'content/es24.js', 'content/es25.js', 'content/es26.js', 'content/ru1.js', 'content/ru2.js', 'content/ru3.js', 'content/ru4.js', 'content/ru5.js', 'content/ru6.js', 'content/ru7.js', 'content/ru8.js', 'content/ru9.js', 'content/ru10.js', 'content/ru11.js', 'content/ru12.js', 'content/ru13.js', 'content/ru14.js', 'content/ru15.js', 'content/ru16.js', 'content/ru17.js', 'content/ru18.js', 'content/ru19.js', 'content/ru20.js', 'content/ru21.js', 'content/ru22.js', 'content/ru23.js', 'content/ru24.js', 'content/ru25.js', 'content/ru26.js', 'content/ru27.js', 'content/ru28.js', 'content/ru29.js', 'content/ru30.js', 'manifest.webmanifest', 'icon.svg',
-  ];
+const CACHE = 'lingua-v142';
+const FILES = ['./', 'index.html', 'css/app.css', 'js/core.js', 'js/courses.js', 'js/terms.js', 'js/manifest.js', 'js/morph.js', 'js/extra.js', 'js/app.js', 'js/sync.js', 'firebase-config.js', 'manifest.webmanifest', 'icon.svg'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', (e) => {
   const u = new URL(e.request.url);
-  if (e.request.method !== 'GET' || u.origin !== location.origin) return;
+  if (e.request.method !== 'GET') return;
+  /* 웹 글꼴: 한 번 받으면 캐시에서 (오프라인에서도 같은 글꼴) */
+  if (u.hostname === 'fonts.googleapis.com' || u.hostname === 'fonts.gstatic.com') {
+    e.respondWith(caches.match(e.request).then((hit) => hit || fetch(e.request).then((r) => { const cp = r.clone(); caches.open(CACHE).then((c) => c.put(e.request, cp)); return r; })));
+    return;
+  }
+  if (u.origin !== location.origin) return;
   e.respondWith(fetch(e.request).then((r) => { const cp = r.clone(); caches.open(CACHE).then((c) => c.put(e.request, cp)); return r; }).catch(() => caches.match(e.request, { ignoreSearch: true })));
 });

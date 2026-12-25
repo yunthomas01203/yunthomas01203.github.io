@@ -1,5 +1,3 @@
-LL.course({ id: 'zh', name: '중국어', native: '中文', tts: 'zh-CN', sample: '你好', hasReading: true,
-  levels: ['입문 (발음·성조·한자)', '초급 (HSK 1~2)', '중급 (HSK 3~4)', '중상급 (HSK 5)', '고급 (HSK 6 이상)'] });
 LL.add('zh', [
 { id: 's1', lv: 1, t: 'script', title: '성조: 네 개의 높낮이와 경성', sub: '중국어 발음의 절반', body: `
 표준 중국어(普通话)는 음절마다 정해진 높낮이가 있고, 높낮이가 바뀌면 다른 단어가 됩니다. 음 높이를 1(낮음)~5(높음)로 나타내면 다음과 같습니다.

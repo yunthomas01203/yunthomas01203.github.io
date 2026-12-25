@@ -1,5 +1,3 @@
-LL.course({ id: 'es', name: '스페인어', native: 'Español', tts: 'es-ES', sample: 'Hola, ¿qué tal?',
-  levels: ['입문 (발음·철자)', '초급 (A1~A2)', '중급 (B1)', '중상급 (B2)', '고급 (C1~C2)'] });
 LL.add('es', [
 { id: 's1', lv: 1, t: 'script', title: '알파벳과 발음', sub: '쓰인 대로 읽는 언어', body: `
 스페인어는 철자와 발음이 거의 1:1로 대응합니다. 규칙만 알면 처음 보는 단어도 정확히 읽을 수 있습니다.

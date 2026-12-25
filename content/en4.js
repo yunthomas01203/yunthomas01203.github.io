@@ -269,7 +269,7 @@ be동사 외의 모든 동사(일반동사)는 현재형에서 **3인칭 단수(
 - **습관·반복**: I **get up** at 7 every day.
 - **변하지 않는 사실**: Water **boils** at 100°C. / The sun **rises** in the east.
 - **일정표상의 미래**: The train **leaves** at 6:30 tomorrow.
-- 「지금 하고 있는 일」은 현재진행형(be + -ing): I'**m eating** now. (→ 「시제 ①」 과)
+- 「지금 하고 있는 일」은 현재진행형(be + -ing): I'**m eating** now. (→ 현재진행형 과)
 
 ## 빈도 부사 — 위치에 주의
 

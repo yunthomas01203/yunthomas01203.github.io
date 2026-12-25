@@ -211,8 +211,8 @@ quiz: `"fast, reliable, and affordable"의 수사 기법은?|3의 법칙|두음 
 - 영국: **Cheers**(고마워 / 건배 / 잘 가), **brilliant**(훌륭한), **mate**(친구), **fancy**(원하다: Fancy a cup of tea?), **knackered**(녹초가 된), **gutted**(몹시 실망한), **sorted**(해결된)
 - 미국: **awesome**, **buddy / dude**, **sure**(천만에), **You're welcome**, **I'm beat**(녹초다)
 - 영국인은 **understatement**(완서법)를, 미국인은 **enthusiasm**(열광적 표현)을 선호하는 경향이 있습니다: 같은 상황에서 영국인은 "Not bad", 미국인은 "Awesome!"`,
-ex: `Let's take the elevator to the fifth floor.|5층까지 엘리베이터를 타자.|AmE
-Let's take the lift to the fifth floor.|5층까지 엘리베이터를 타자.|BrE
+ex: `Let's take the elevator to the sixth floor.|6층까지 엘리베이터를 타자.|AmE: first floor가 1층
+Let's take the lift to the fifth floor.|6층(영국식 fifth floor)까지 엘리베이터를 타자.|BrE: ground floor가 1층
 I'd like fish and chips, please.|피시 앤드 칩스 주세요.|BrE chips = 감자튀김
 Could we have the bill, please?|계산서 주시겠어요?|BrE
 Could we get the check, please?|계산서 주시겠어요?|AmE

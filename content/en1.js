@@ -1,5 +1,3 @@
-LL.course({ id: 'en', name: '영어', native: 'English', tts: 'en-US', sample: 'Hello, nice to meet you.',
-  levels: ['기초 (소리·문장 뼈대)', '초중급 (A2~B1)', '중급 (B1~B2)', '중상급 (B2~C1)', '고급 (C1~C2)'] });
 LL.add('en', [
 { id: 's1', lv: 1, t: 'script', title: '모음: 한국어에 없는 구별', sub: '길이가 아니라 혀와 입의 모양', body: `
 영어 모음은 철자와 소리가 일치하지 않고, 한국어 다섯~일곱 모음으로 덮을 수 없습니다. "길게/짧게"가 아니라 **긴장/이완**과 **입 벌림**으로 구별합니다.

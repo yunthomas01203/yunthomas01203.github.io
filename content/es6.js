@@ -271,8 +271,8 @@ estudiar|공부하다|Estudio español dos horas al día.|하루에 두 시간 �
 aprender|배우다|Quiero aprender a tocar la guitarra.|기타 치는 법을 배우고 싶어요.
 leer|읽다|Leo antes de dormir.|자기 전에 책을 읽어요.
 escribir|쓰다|Le escribo un correo a mi profesor.|교수님께 메일을 써요.
-hablar|말하다|¿Puedes hablar más despacio?|좀 더 천천히 말해 줄 수 있어?
-decir|말하다 (i, -go)|¿Qué dices? No te oigo.|뭐라고? 안 들려.
+hablar|말하다, 이야기하다 (언어를 말하다)|¿Puedes hablar más despacio?|좀 더 천천히 말해 줄 수 있어?
+decir|(내용을) 말하다, 이르다 (i, -go)|¿Qué dices? No te oigo.|뭐라고? 안 들려.
 escuchar|듣다|Escucho música mientras trabajo.|일하면서 음악을 들어요.
 ver|보다 (veo)|Esta noche vemos una película.|오늘 밤에 영화를 봐요.
 mirar|바라보다|Mira esta foto.|이 사진 좀 봐.
