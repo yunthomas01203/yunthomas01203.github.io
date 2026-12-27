@@ -202,6 +202,182 @@
   };
   LL.toneVariants = toneVariants;
 
+  /* ================= 독일어 ================= */
+  /* 강변화·혼합변화·불규칙 동사: 부정사|3인칭 현재|과거(ich·er)|완료(조동사 + 과거분사)|뜻 */
+  const DE_STRONG = `befehlen|befiehlt|befahl|hat befohlen|명령하다
+beginnen|beginnt|begann|hat begonnen|시작하다
+beißen|beißt|biss|hat gebissen|물다
+bieten|bietet|bot|hat geboten|제공하다
+binden|bindet|band|hat gebunden|묶다
+bitten|bittet|bat|hat gebeten|부탁하다
+bleiben|bleibt|blieb|ist geblieben|머무르다
+braten|brät|briet|hat gebraten|굽다
+brechen|bricht|brach|hat gebrochen|깨다, 부수다
+brennen|brennt|brannte|hat gebrannt|타다
+bringen|bringt|brachte|hat gebracht|가져오다
+denken|denkt|dachte|hat gedacht|생각하다
+empfehlen|empfiehlt|empfahl|hat empfohlen|추천하다
+entscheiden|entscheidet|entschied|hat entschieden|결정하다
+essen|isst|aß|hat gegessen|먹다
+fahren|fährt|fuhr|ist gefahren|(타고) 가다
+fallen|fällt|fiel|ist gefallen|떨어지다
+fangen|fängt|fing|hat gefangen|잡다
+finden|findet|fand|hat gefunden|찾다, 여기다
+fliegen|fliegt|flog|ist geflogen|날다, 비행기로 가다
+fließen|fließt|floss|ist geflossen|흐르다
+geben|gibt|gab|hat gegeben|주다
+gehen|geht|ging|ist gegangen|가다
+gelten|gilt|galt|hat gegolten|유효하다, 통하다
+genießen|genießt|genoss|hat genossen|즐기다
+geschehen|geschieht|geschah|ist geschehen|일어나다
+gewinnen|gewinnt|gewann|hat gewonnen|이기다, 얻다
+gießen|gießt|goss|hat gegossen|붓다, 물 주다
+greifen|greift|griff|hat gegriffen|잡다
+halten|hält|hielt|hat gehalten|잡다, 멈추다
+heben|hebt|hob|hat gehoben|들어 올리다
+heißen|heißt|hieß|hat geheißen|~라고 불리다
+helfen|hilft|half|hat geholfen|돕다
+kennen|kennt|kannte|hat gekannt|(경험으로) 알다
+klingen|klingt|klang|hat geklungen|소리가 나다, ~하게 들리다
+kommen|kommt|kam|ist gekommen|오다
+laden|lädt|lud|hat geladen|싣다, 충전하다
+lassen|lässt|ließ|hat gelassen|두다, ~하게 하다
+laufen|läuft|lief|ist gelaufen|달리다, 걷다
+leiden|leidet|litt|hat gelitten|고통받다
+leihen|leiht|lieh|hat geliehen|빌려주다
+lesen|liest|las|hat gelesen|읽다
+liegen|liegt|lag|hat gelegen|누워 있다, 놓여 있다
+lügen|lügt|log|hat gelogen|거짓말하다
+messen|misst|maß|hat gemessen|재다
+nehmen|nimmt|nahm|hat genommen|잡다, 타다, 고르다
+nennen|nennt|nannte|hat genannt|부르다, 이름 붙이다
+raten|rät|riet|hat geraten|조언하다, 추측하다
+rennen|rennt|rannte|ist gerannt|달리다
+riechen|riecht|roch|hat gerochen|냄새 맡다, 냄새가 나다
+rufen|ruft|rief|hat gerufen|부르다
+scheinen|scheint|schien|hat geschienen|빛나다, ~처럼 보이다
+schieben|schiebt|schob|hat geschoben|밀다
+schlafen|schläft|schlief|hat geschlafen|자다
+schlagen|schlägt|schlug|hat geschlagen|치다
+schließen|schließt|schloss|hat geschlossen|닫다
+schneiden|schneidet|schnitt|hat geschnitten|자르다
+schreiben|schreibt|schrieb|hat geschrieben|쓰다
+schreien|schreit|schrie|hat geschrien|외치다
+schweigen|schweigt|schwieg|hat geschwiegen|침묵하다
+sehen|sieht|sah|hat gesehen|보다
+singen|singt|sang|hat gesungen|노래하다
+sinken|sinkt|sank|ist gesunken|가라앉다, 떨어지다
+sitzen|sitzt|saß|hat gesessen|앉아 있다
+sprechen|spricht|sprach|hat gesprochen|말하다
+springen|springt|sprang|ist gesprungen|뛰다
+stehen|steht|stand|hat gestanden|서 있다
+stehlen|stiehlt|stahl|hat gestohlen|훔치다
+steigen|steigt|stieg|ist gestiegen|오르다
+sterben|stirbt|starb|ist gestorben|죽다
+streiten|streitet|stritt|hat gestritten|다투다
+tragen|trägt|trug|hat getragen|나르다, 입다
+treffen|trifft|traf|hat getroffen|만나다, 맞히다
+treiben|treibt|trieb|hat getrieben|몰다, (운동을) 하다
+trinken|trinkt|trank|hat getrunken|마시다
+tun|tut|tat|hat getan|하다
+vergessen|vergisst|vergaß|hat vergessen|잊다
+verlieren|verliert|verlor|hat verloren|잃다
+verstehen|versteht|verstand|hat verstanden|이해하다
+wachsen|wächst|wuchs|ist gewachsen|자라다
+waschen|wäscht|wusch|hat gewaschen|씻다
+werfen|wirft|warf|hat geworfen|던지다
+wissen|weiß|wusste|hat gewusst|(사실을) 알다
+ziehen|zieht|zog|hat gezogen|끌다, 이사하다
+zwingen|zwingt|zwang|hat gezwungen|강요하다`.split('\n').map((x) => x.split('|'));
+  /* 규칙(약변화) 동사: 부정사|뜻|완료 조동사(없으면 hat) */
+  const DE_WEAK = `machen|하다, 만들다
+spielen|놀다, (경기·악기를) 하다
+lernen|배우다
+wohnen|살다, 거주하다
+kaufen|사다
+kochen|요리하다
+sagen|말하다
+fragen|묻다
+hören|듣다
+brauchen|필요하다
+suchen|찾다
+zeigen|보여 주다
+glauben|믿다, 생각하다
+lieben|사랑하다
+leben|살다
+arbeiten|일하다
+warten|기다리다
+antworten|대답하다
+kosten|값이 ~이다
+öffnen|열다
+reden|이야기하다
+baden|목욕하다
+tanzen|춤추다
+reisen|여행하다|ist
+heiraten|결혼하다
+besuchen|방문하다
+bezahlen|지불하다
+erklären|설명하다
+erzählen|이야기해 주다
+studieren|대학에서 공부하다
+telefonieren|통화하다
+probieren|맛보다, 시도하다
+holen|가져오다
+legen|놓다, 눕히다
+stellen|세워 놓다
+setzen|앉히다, 놓다
+malen|그리다
+putzen|청소하다
+bauen|짓다
+feiern|축하하다, 파티하다
+wandern|하이킹하다|ist
+sammeln|모으다
+lächeln|미소 짓다
+rechnen|계산하다
+zeichnen|(선으로) 그리다
+atmen|숨 쉬다`.split('\n').map((x) => x.split('|'));
+  const DE_P = ['ich', 'du', 'er/sie/es', 'wir', 'ihr', 'sie/Sie'];
+  const DE_IRR = { sein: 'bin bist ist sind seid sind', haben: 'habe hast hat haben habt haben', werden: 'werde wirst wird werden werdet werden', tun: 'tue tust tut tun tut tun' };
+  const DE_MODAL = { können: 'kann', müssen: 'muss', dürfen: 'darf', sollen: 'soll', wollen: 'will', mögen: 'mag', wissen: 'weiß' };
+  const deStem = (inf) => (/e[lr]n$/.test(inf) ? inf.slice(0, -1) : inf.slice(0, -2));
+  const needE = (st) => /[td]$/.test(st) || /(ch|[^aeiouäöülrmnh])[mn]$/.test(st);
+  /* 현재형 6인칭 */
+  const dePres = (inf) => {
+    if (DE_IRR[inf]) return DE_IRR[inf].split(' ');
+    const st = deStem(inf);
+    if (DE_MODAL[inf]) { const s3 = DE_MODAL[inf]; return [s3, /[sß]$/.test(s3) ? s3 + 't' : s3 + 'st', s3, inf, st + 't', inf]; }
+    const strong = DE_STRONG.find((v) => v[0] === inf), e = needE(st), sib = /[sßzx]$/.test(st);
+    let du = st + (e ? 'est' : sib ? 't' : 'st'), er = st + (e ? 'et' : 't');
+    if (strong && strong[1] !== er) {
+      er = strong[1];
+      const base = er.replace(/t$/, '');
+      du = /[t]$/.test(st) ? er + 'st' : /d$/.test(st) ? base + 'st' : /[sßzx]$/.test(base) ? er : base + 'st';
+    }
+    let ich = st + 'e';
+    if (/eln$/.test(inf)) ich = st.replace(/el$/, 'le');
+    const pl = /e[lr]n$/.test(inf) ? inf : st + 'en';
+    return [ich, du, er, pl, st + (e ? 'et' : 't'), pl];
+  };
+  /* 과거형(3인칭 단수)과 현재완료 */
+  const deWeakPrat = (inf) => { const st = deStem(inf); return st + (needE(st) ? 'ete' : 'te'); };
+  const deWeakPP = (inf) => {
+    const st = deStem(inf), t = needE(st) ? 'et' : 't';
+    if (/ieren$/.test(inf) || /^(be|er|ver|zer|ent|emp|ge|miss)/.test(inf)) return st + t;
+    return 'ge' + st + t;
+  };
+  LL.dePres = dePres;
+  const DE_ART = { def: { 1: ['der', 'die', 'das', 'die'], 4: ['den', 'die', 'das', 'die'], 3: ['dem', 'der', 'dem', 'den'], 2: ['des', 'der', 'des', 'der'] },
+    ind: { 1: ['ein', 'eine', 'ein', 'keine'], 4: ['einen', 'eine', 'ein', 'keine'], 3: ['einem', 'einer', 'einem', 'keinen'], 2: ['eines', 'einer', 'eines', 'keiner'] } };
+  const DE_END = { def: { 1: ['e', 'e', 'e', 'en'], 4: ['en', 'e', 'e', 'en'], 3: ['en', 'en', 'en', 'en'], 2: ['en', 'en', 'en', 'en'] },
+    ind: { 1: ['er', 'e', 'es', 'en'], 4: ['en', 'e', 'es', 'en'], 3: ['en', 'en', 'en', 'en'], 2: ['en', 'en', 'en', 'en'] },
+    none: { 1: ['er', 'e', 'es', 'e'], 4: ['en', 'e', 'es', 'e'], 3: ['em', 'er', 'em', 'en'] } };
+  /* 명사: [단수 1·4·3격, 2격, 복수 1·4·2격, 복수 3격, 뜻] */
+  const DE_N = { art: [['Tisch', 'Tisches', 'Tische', 'Tischen', '책상'], ['Lampe', 'Lampe', 'Lampen', 'Lampen', '전등'], ['Buch', 'Buches', 'Bücher', 'Büchern', '책']],
+    none: [['Kaffee', '', 'Äpfel', 'Äpfeln', '커피 / 사과(복수)'], ['Milch', '', 'Äpfel', 'Äpfeln', '우유 / 사과(복수)'], ['Brot', '', 'Äpfel', 'Äpfeln', '빵 / 사과(복수)']] };
+  const DE_ADJ = { art: [['neu', '새'], ['alt', '오래된'], ['groß', '큰'], ['klein', '작은'], ['schön', '예쁜'], ['rot', '빨간']], none: [['frisch', '신선한'], ['heiß', '뜨거운'], ['kalt', '차가운'], ['gut', '좋은'], ['warm', '따뜻한'], ['süß', '단']] };
+  const G = ['남성', '여성', '중성', '복수'], CN = { 1: '1격(주격)', 2: '2격(소유격)', 3: '3격(여격)', 4: '4격(대격)' };
+  const deNoun = (n, g, c) => (g === 3 ? (c === 3 ? n[3] : n[2]) : c === 2 && n[1] ? n[1] : n[0]);
+
   /* ================= 드릴 목록 ================= */
   const items = (lang) => LL.courses[lang].lessons.flatMap((l) => l.items.map((it) => Object.assign({ lid: l.id, lv: l.lv }, it)));
   LL.drillSets = (lang) => {
@@ -238,6 +414,33 @@
       } });
       sets.push({ id: 'zh-py', name: '한자 보고 병음 쓰기(성조 숫자 가능)', n: ts.length, gen: () => {
         const v = rnd(ts); return { q: v.t, k: v.k, tag: '병음', ans: [v.r], py: true, say: v.t };
+      } });
+    }
+    if (lang === 'de') {
+      const nouns = items('de').filter((it) => /^(der|die|das) [A-ZÄÖÜ]/.test(it.t) && !/[,/]/.test(it.t));
+      if (nouns.length) sets.push({ id: 'de-gen', name: '명사의 성 (der·die·das)', n: nouns.length, choice: true, gen: () => {
+        const v = rnd(nouns), art = v.t.split(' ')[0], w = v.t.slice(art.length + 1);
+        return { q: w, k: v.k.replace(/\s*\((복수|pl)[^)]*\)/, ''), tag: '알맞은 관사를 고르세요', show: v.t, choices: ['der', 'die', 'das'], ans: [art], say: v.t };
+      } });
+      const allV = DE_WEAK.map((v) => v[0]).concat(DE_STRONG.map((v) => v[0]), Object.keys(DE_IRR), Object.keys(DE_MODAL));
+      const kOf = (inf) => { const a = DE_STRONG.find((v) => v[0] === inf) || DE_WEAK.find((v) => v[0] === inf); return a ? (a.length === 5 ? a[4] : a[1]) : { sein: '~이다', haben: '가지다', werden: '되다', tun: '하다', können: '~할 수 있다', müssen: '~해야 한다', dürfen: '~해도 된다', sollen: '~해야 한다(남의 뜻)', wollen: '원하다', mögen: '좋아하다', wissen: '(사실을) 알다' }[inf]; };
+      sets.push({ id: 'de-pres', name: '동사 현재형 인칭 변화', n: allV.length, gen: () => {
+        const v = rnd(allV), i = Math.floor(Math.random() * 6), f = dePres(v)[i];
+        return { q: v, k: kOf(v), tag: '현재 · ' + DE_P[i], ans: [f], say: f };
+      } });
+      const pv = DE_STRONG.map((v) => [v[0], v[2], v[3], v[4]]).concat(DE_WEAK.map((v) => [v[0], deWeakPrat(v[0]), (v[2] || 'hat') + ' ' + deWeakPP(v[0]), v[1]]));
+      sets.push({ id: 'de-prat', name: '과거형 (er …)', n: pv.length, gen: () => { const v = rnd(pv); return { q: v[0], k: v[3], tag: '과거 · er/sie/es', ans: [v[1]], say: 'er ' + v[1] }; } });
+      sets.push({ id: 'de-perf', name: '현재완료 (er hat/ist …)', n: pv.length, gen: () => { const v = rnd(pv); return { q: v[0], k: v[3], tag: '현재완료 · er/sie/es (조동사 + 과거분사)', ans: [v[2]], say: 'er ' + v[2] }; } });
+      sets.push({ id: 'de-art', name: '관사 격변화', n: 48, gen: () => {
+        const t = Math.random() < 0.5 ? 'def' : 'ind', g = Math.floor(Math.random() * 4), c = [1, 2, 3, 4][Math.floor(Math.random() * 4)], n = DE_N.art[g === 3 ? Math.floor(Math.random() * 3) : g];
+        const a = DE_ART[t][c][g];
+        return { q: '___ ' + deNoun(n, g, c), k: n[4], tag: CN[c] + ' · ' + G[g] + ' · ' + (t === 'def' ? '정관사' : '부정관사(복수는 kein)'), ans: [a], say: a + ' ' + deNoun(n, g, c) };
+      } });
+      sets.push({ id: 'de-adj', name: '형용사 어미', n: 120, gen: () => {
+        const t = ['def', 'ind', 'none'][Math.floor(Math.random() * 3)], g = Math.floor(Math.random() * 4), c = t === 'none' ? [1, 3, 4][Math.floor(Math.random() * 3)] : [1, 2, 3, 4][Math.floor(Math.random() * 4)];
+        const pool = t === 'none' ? DE_N.none : DE_N.art, n = g === 3 ? pool[0] : pool[g], adj = rnd(t === 'none' ? DE_ADJ.none : DE_ADJ.art);
+        const art = t === 'none' ? '' : DE_ART[t][c][g] + ' ', form = adj[0] + DE_END[t][c][g];
+        return { q: art + '___ ' + deNoun(n, g, c), k: adj[0] + ' (' + adj[1] + ')', tag: CN[c] + ' · ' + G[g] + ' · ' + { def: '정관사 뒤', ind: '부정관사·kein 뒤', none: '관사 없음' }[t], ans: [form], say: art + form + ' ' + deNoun(n, g, c) };
       } });
     }
     const M = LL.M[lang];

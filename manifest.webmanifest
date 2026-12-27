@@ -1,2 +1,2 @@
-{"name":"Lingua Atlas","short_name":"Lingua Atlas","description":"깊이 있는 언어 학습","start_url":"./","scope":"./","display":"standalone","background_color":"#eef2f0","theme_color":"#15232d","lang":"ko",
-"icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
+{ "name": "외국어학습", "short_name": "외국어학습", "start_url": "./", "display": "standalone", "background_color": "#f3f4f6", "theme_color": "#14161a", "lang": "ko",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }] }

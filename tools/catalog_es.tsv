@@ -1,0 +1,326 @@
+id	lv	t	unit	title	sub	items	ex	body
+b1	1	grammar	① 소리와 첫인사	스페인어는 어떤 언어인가요	어순·주어 생략·남성과 여성 — 앞으로 만날 것 미리 보기	7	8	2167
+s1	1	script	① 소리와 첫인사	알파벳과 모음 다섯: a·e·i·o·u	27자의 이름과, 언제나 같은 소리를 내는 모음 다섯	16	10	1998
+v1	1	phrase	① 소리와 첫인사	첫인사: Hola·Gracias·Adiós	만날 때·고마울 때·미안할 때·헤어질 때	17	11	3055
+s1b	1	script	① 소리와 첫인사	자음 ① 된소리 p·t·k와 한국어와 비슷한 자음	papá는 [빠빠], taco는 [따꼬] — 숨을 내뿜지 않아요	16	10	2071
+b2	1	grammar	① 소리와 첫인사	"저는 민준이에요": soy·eres·es	동사 ser로 이름·국적·직업 말하기	13	12	2180
+s1c	1	script	② 첫 문장	자음 ② 읽는 법이 다른 글자: c·g, h, ch, ñ, ll	cena는 [세나], gente는 [헨떼], hola는 [올라]	17	12	2210
+b3	1	grammar	② 첫 문장	명사의 성: un libro, una casa	모든 명사는 남성 아니면 여성 — -o는 남성, -a는 여성이 많아요	12	12	1997
+b4	1	grammar	② 첫 문장	"그 책, 책들": el·la와 복수 -s	정해진 것 앞의 el·la·los·las와 복수 만들기	12	11	1845
+s1d	1	script	② 첫 문장	자음 ③ r과 rr: pero와 perro	한 번 튕기는 r, 여러 번 떠는 rr — 그리고 부드러워지는 b·d·g	13	11	2096
+b5	1	grammar	② 첫 문장	아니에요·~예요?: no와 질문 만들기	No soy español. · ¿Eres coreana? — Sí, soy coreana.	9	11	1874
+b6	1	vocab	② 첫 문장	숫자 0~15	cero, uno, dos… quince — 개수와 번호 말하기	17	11	1714
+s2	1	script	③ 강세와 생활 표현	강세 ① 어디를 세게 읽을까: 규칙 두 개	모음·n·s로 끝나면 뒤에서 둘째, 그 밖의 자음이면 마지막	15	10	2036
+b7	1	grammar	③ 강세와 생활 표현	"있어요?": hay	¿Hay café? — Sí, hay. / No, no hay.	9	11	1802
+b8	1	grammar	③ 강세와 생활 표현	"원해요·주세요": quiero와 por favor	Quiero un café. · ¿Qué quieres? · Un café con leche, por favor.	12	11	1952
+s2b	1	script	③ 강세와 생활 표현	강세 ② 악센트 부호: café, tú, ¿qué?	부호를 찍는 세 경우 — 규칙을 벗어날 때, 같은 철자를 구별할 때, 의문사	12	11	1856
+b9	1	vocab	③ 강세와 생활 표현	숫자 16~100과 값 말하기	dieciséis, veinte, cien — ¿Cuánto es? — Son cinco euros.	18	12	2092
+b10	1	grammar	④ 묻고 답하기	"어디 있어요? 어때요?": estoy·estás·está	¿Dónde está el baño? · ¿Cómo estás? — Estoy bien.	11	12	2025
+b11	1	grammar	④ 묻고 답하기	의문사로 묻기: qué·quién·dónde·cómo·cuánto	¿Quién es? · ¿De dónde eres? · ¿Cuántos perros hay?	8	12	1881
+s3	1	script	④ 묻고 답하기	이어 말하기와 억양: 단어를 넘어 문장의 소리로	los amigos는 [로사미고스] · 질문은 끝을 올리고, 의문사 질문은 내려요	9	10	2091
+v1b	1	phrase	④ 묻고 답하기	자기소개: 이름·출신·사는 곳, 그리고 tú와 usted	Me llamo… · Soy de… · Vivo en… · ¿Cómo está usted?	13	12	2348
+g20	2	grammar	① 주어와 명사	"우리는·그들은": 주어 대명사와 ser의 여섯 모양	yo·tú·él·ella·usted / nosotros·vosotros·ellos·ustedes — soy, eres, es, somos, sois, son	12	12	2381
+g1	2	grammar	① 주어와 명사	명사의 성 ② 끝을 보면 보여요: -ción·-dad는 여성, -ma는 남성	-o·-a 말고도 성을 알려 주는 끝 — 꼭 외울 예외는 몇 개뿐	17	12	2023
+g1b	2	grammar	① 주어와 명사	복수 ② canción → canciones, luz → luces	자음 끝 복수와, 철자·부호가 바뀌는 복수	10	11	1768
+g1c	2	grammar	① 주어와 명사	관사 ② 언제 쓰고 언제 빼나: El café es bueno. · Soy médico.	"~라는 것 전체"의 el·la, 몇몇의 unos·unas, 관사를 빼는 자리	7	12	1734
+g30	2	grammar	① 주어와 명사	형용사 ① 명사 뒤에서 성·수를 맞춰요: una casa blanca	rojo·roja·rojos·rojas — 꾸미는 말은 뒤에, 모양은 명사에 맞춰	15	12	1977
+g21	2	grammar	① 주어와 명사	"이·그·저": este, ese, aquel	한국어처럼 세 단계의 거리 — 모양은 명사의 성·수에 맞춰	11	11	1641
+g21b	2	grammar	① 주어와 명사	"나의·너의": mi, tu, su, nuestro	소유사는 주인이 아니라 가진 물건의 수에 맞춰요	12	12	1739
+g2	2	grammar	② ser·estar·hay·tener	estar의 여섯 모양: 어디에 있어요, 어떤 상태예요	estoy, estás, está, estamos, estáis, están	12	12	1925
+g2b	2	grammar	② ser·estar·hay·tener	ser와 estar 고르기: "어떤 사람인가" vs "지금 어떤가"	Es simpático, pero hoy está triste.	6	11	1827
+g2c	2	grammar	② ser·estar·hay·tener	ser와 estar ② 같은 말, 다른 뜻: es aburrido / está aburrido	형용사의 뜻이 바뀌는 짝과, 행사가 열리는 곳의 ser	9	12	1932
+g22	2	grammar	② ser·estar·hay·tener	hay와 estar: "있어요?"와 "어디 있어요?"	처음 꺼내는 것은 hay, 이미 정해진 것의 자리는 estar	12	12	1841
+g22b	2	grammar	② ser·estar·hay·tener	tener ① "가지고 있어요": 가족·물건·나이	tengo, tienes, tiene, tenemos, tenéis, tienen	10	12	2032
+g22c	2	grammar	② ser·estar·hay·tener	tener ② "배고파요·추워요": tener hambre, tener frío	몸의 느낌을 "가지고 있다"로 말해요 — 그리고 Hace frío와의 차이	10	12	1965
+g3	2	grammar	③ 동사의 현재형	현재형 ① -ar 동사: hablo, hablas, habla…	원형에서 -ar를 떼고 주어에 맞는 끝을 붙여요	12	12	1957
+g3b	2	grammar	③ 동사의 현재형	현재형 ② -er·-ir 동사: como, vivo	둘은 우리·너희 모양만 달라요 — comemos / vivimos	13	12	1833
+g23	2	grammar	③ 동사의 현재형	일반 동사로 묻기: ¿Hablas inglés? ¿Con quién vives?	주어의 자리, 새 의문사 cuándo·por qué·cuál, 전치사 + 의문사	7	12	1753
+g23b	2	grammar	③ 동사의 현재형	"아무것도·아무도·한 번도": nada, nadie, nunca	No como nada. — 스페인어에서는 부정이 겹쳐도 정상이에요	10	12	1730
+g3c	2	grammar	③ 동사의 현재형	어간이 바뀌는 동사 ① e → ie: quiero, pienso, empiezo	세게 읽는 e가 ie로 — 우리·너희 모양은 그대로	10	10	1931
+g3d	2	grammar	③ 동사의 현재형	어간이 바뀌는 동사 ② o → ue: puedo, vuelvo, cuesta	세게 읽는 o가 ue로 — jugar는 u가 ue로	10	11	1949
+g3e	2	grammar	③ 동사의 현재형	어간이 바뀌는 동사 ③ e → i: pido, repito, sirvo	-ir 동사에만 있는 무늬 — 그리고 세 무리 정리	8	10	1827
+g3f	2	grammar	③ 동사의 현재형	yo만 다른 동사 ① -go: hago, pongo, salgo, digo	나머지 다섯 모양은 규칙대로 — yo 하나만 -go	11	12	1913
+g3g	2	grammar	③ 동사의 현재형	yo만 다른 동사 ② conozco, sé, veo, doy — saber와 conocer	"알다"가 둘: 정보를 아는 saber, 겪어서 아는 conocer	9	12	1691
+g3h	2	grammar	③ 동사의 현재형	"가요·와요": ir와 venir, 그리고 al·del	voy, vas, va… · vengo, vienes… · a + el = al, de + el = del	15	12	2113
+g26	2	grammar	④ 동사로 더 말하기	"~하고 싶어요, ~할 수 있어요": quiero + 원형, puedo + 원형	첫 동사만 바꾸고 둘째 동사는 원형 그대로	9	12	1681
+g26b	2	grammar	④ 동사로 더 말하기	"~할 줄 알아요": saber + 원형, necesitar·preferir + 원형	Sé nadar, pero hoy no puedo. — 배운 능력과 지금의 사정	7	12	1911
+g26c	2	grammar	④ 동사로 더 말하기	"~해야 해요": tener que, hay que, deber	누구의 의무인가, 얼마나 강한가에 따라 셋	7	11	1887
+g36	2	grammar	④ 동사로 더 말하기	"~할 거예요": ir a + 원형, 그리고 현재형으로 말하는 미래	¿Qué vas a hacer mañana? — Voy a estudiar.	9	12	1835
+g26d	2	grammar	④ 동사로 더 말하기	시작·반복·끝: empezar a, volver a, acabar de, dejar de	동사 + 전치사 + 원형 — 전치사는 동사와 한 덩어리로 외워요	8	11	1764
+g25	2	grammar	④ 동사로 더 말하기	"지금 ~하고 있어요": estar + -ando·-iendo	Estoy comiendo. — 바로 지금을 강조할 때만	9	11	2024
+g4	2	grammar	④ 동사로 더 말하기	"좋아해요" ① Me gusta el café: 좋아하는 것이 주어예요	간접 목적어 me·te·le와 gusta·gustan	9	10	1935
+g4b	2	grammar	④ 동사로 더 말하기	"좋아해요" ② nos·os·les와 A mí también	A Ana le gusta… · ¿A ti? — A mí también. / A mí tampoco.	8	11	1944
+g4c	2	grammar	④ 동사로 더 말하기	gustar와 같은 무리: encantar, interesar, doler, parecer	Me encanta. · Me interesa. · Me duele la cabeza. · ¿Qué te parece?	10	11	1774
+g27	2	grammar	④ 동사로 더 말하기	재귀동사 ① 하루 일과: me levanto, me ducho	동작이 나에게 돌아올 때 붙이는 me·te·se·nos·os·se	12	11	2134
+g27b	2	grammar	④ 동사로 더 말하기	재귀동사 ② 뜻이 바뀌는 동사와 "서로"	ir / irse · dormir / dormirse · quedar / quedarse · Nos vemos.	9	11	1857
+g37	2	grammar	④ 동사로 더 말하기	"그것을 사요": lo, la, los, las — 이미 말한 것을 짧게	¿El libro? Lo compro. · ¿Conoces a Ana? — Sí, la conozco. · No lo sé.	7	12	2657
+g29	2	grammar	⑤ 장소·시간·비교	전치사 ① a·en·de: 어디로, 어디에, 어디서 — 그리고 사람 앞의 a	Voy a la playa. · Estoy en la playa. · Veo a Ana.	10	13	2186
+g29b	2	grammar	⑤ 장소·시간·비교	전치사 ② 위치 표현과 "나와 함께": cerca de, al lado de, conmigo	어디에 있는지 자세히 — 그리고 전치사 뒤의 mí·ti	14	12	1973
+g24	2	grammar	⑤ 장소·시간·비교	시각: ¿Qué hora es? — Son las dos y media.	es la una / son las dos · y·menos · ¿A qué hora…? — A las ocho.	12	12	2055
+g24b	2	grammar	⑤ 장소·시간·비교	요일·달·날짜: el lunes, en mayo, el 5 de mayo	요일 앞에는 el, 달 앞에는 en — 날짜는 "일 + de + 달"	15	11	1997
+g24c	2	grammar	⑤ 장소·시간·비교	큰 숫자와 서수: cien, quinientos, mil · primero, segundo	100 이상의 수, 연도 읽기, 첫째·둘째	13	12	2264
+g29c	2	grammar	⑤ 장소·시간·비교	시간의 전치사: desde·hasta, antes de, después de, desde hace	de nueve a cinco · antes de comer · Estudio español desde hace un año.	8	12	2210
+g28	2	grammar	⑤ 장소·시간·비교	비교 ① más … que, tan … como: "~보다 더", "~만큼"	Ana es más alta que Luis. · Es tan caro como el otro.	10	12	2138
+g28b	2	grammar	⑤ 장소·시간·비교	비교 ② mejor·peor·mayor·menor, "가장 ~한", -ísimo	Es la mejor paella. · la ciudad más bonita de España · carísimo	11	12	2358
+g30b	2	grammar	⑤ 장소·시간·비교	부사: muy와 mucho, bien과 bueno, -mente	Es muy bueno. · Trabajo mucho. · Hablas muy bien. · normalmente	11	12	2092
+c1	2	confuse	⑤ 장소·시간·비교	por와 para ① para: 목적·받는 사람·가는 곳·기한	para는 "→ 목표"를 가리키는 화살표	8	11	1946
+c1b	2	confuse	⑤ 장소·시간·비교	por와 para ② por: 이유·지나가는 곳·때·수단과 교환	Gracias por todo. · por el parque · por la mañana · por teléfono	9	12	2127
+g33	2	grammar	⑥ 과거	과거 ① 현재완료: He comido. — 오늘·이번 주에 한 일	he, has, ha, hemos, habéis, han + -ado / -ido	11	12	2242
+g33b	2	grammar	⑥ 과거	현재완료 ② 경험과 ya·todavía no: ¿Has estado en México?	해 본 적 있어요? · 벌써 했어요 · 아직 안 했어요	8	11	1820
+g5	2	grammar	⑥ 과거	과거 ② 단순과거 규칙형: hablé, comí, viví	어제·지난주·~년에 끝난 일 — Ayer comí paella.	11	12	2322
+g5b	2	grammar	⑥ 과거	단순과거 ② 자주 쓰는 불규칙: fui, estuve, tuve, hice, vi	ser와 ir는 모양이 같아요 — Fui a Madrid. / Fue muy bonito.	11	12	2037
+g32	2	grammar	⑥ 과거	과거 ③ 불완료과거: "~하곤 했어요, ~였어요"	hablaba, comía, vivía — 불규칙은 era, iba, veía 셋뿐	11	12	2307
+g32b	2	grammar	⑥ 과거	두 과거 고르기: 무대(불완료과거)와 사건(단순과거)	Estaba en casa cuando llamó Ana.	7	11	2056
+g1d	2	grammar	⑦ 정리와 심화	정리 ① 명사의 성 더 알기: el agua fría, la capital, un gran amigo	앞에서 미뤄 둔 예외를 한곳에 모아요	10	11	2004
+g20b	2	grammar	⑦ 정리와 심화	정리 ② 부르는 말: señor·don, 성 두 개, 그리고 vos	El señor López no está. · Buenos días, don Carlos. · Vos sos…	10	11	2044
+g21c	2	grammar	⑦ 정리와 심화	정리 ③ "내 거예요": mío, tuyo, suyo, el mío	Es mío. · Mi coche es rojo; el tuyo es azul. · un amigo mío	8	11	1754
+g3i	2	grammar	⑦ 정리와 심화	정리 ④ 불규칙 현재형 더 보기: oigo, construyo, elijo, conduzco	소리를 지키려고 철자가 바뀌는 동사와 그 밖의 yo 불규칙	11	11	2085
+g25b	2	grammar	⑦ 정리와 심화	정리 ⑤ 현재분사로 더 말하기: sigo viviendo, llevo dos años estudiando	계속·지속·방법의 -ndo, 그리고 현재분사를 쓰지 않는 자리	8	11	1954
+g31	2	grammar	⑦ 정리와 심화	정리 ⑥ 단순과거의 불규칙 총정리 ① 철자만 바뀌는 동사와 pidió·durmió	busqué, llegué, empecé · leyó, oyó · pidió, durmió — 소리를 지키려는 작은 변화	9	12	2533
+g31b	2	grammar	⑦ 정리와 심화	정리 ⑦ 단순과거의 불규칙 총정리 ② 어간이 바뀌는 동사: pude, puse, quise, dije	u 무리 · i 무리 · j 무리 — 어미는 모두 -e, -iste, -o, -imos, -isteis, -ieron · 그리고 dar	9	12	2526
+g31c	2	grammar	⑦ 정리와 심화	정리 ⑧ 단순과거로 바꾸면 뜻이 달라지는 동사: supe, conocí, quise, pude	sabía(알고 있었다) / supe(알게 됐다) · no quería / no quise · había / hubo	8	12	2698
+g34	2	grammar	⑦ 정리와 심화	정리 ⑨ 과거를 말하는 시간 표현: hace dos años, hace… que, de niño	Me mudé hace tres años. · Hace tres años que vivo aquí. · Hace mucho que no te veo.	8	11	2588
+g34b	2	grammar	⑦ 정리와 심화	정리 ⑩ 이야기 잇기: primero, de repente, al final, como, así que	순서를 잇는 말 · 이유와 결과 · 듣는 사람의 맞장구	9	12	2862
+g35	2	grammar	⑦ 정리와 심화	정리 ⑪ 축소사: casita, cafecito, un momentito	-ito·-ita로 작음·귀여움·친근함을 — 만드는 법과 지역 차이	9	10	2373
+g35b	2	grammar	⑦ 정리와 심화	정리 ⑫ 증대사와 굳어진 낱말: golazo, cajón, bocadillo	-ón·-azo·-ote로 크게 · -azo는 "치기"도 · 뜻이 굳어진 낱말 · 경멸사는 알아듣기만	9	11	2380
+v10	2	vocab	⑧ 어휘	가족과 사람	관계, 호칭, 인생의 단계	30	10	3799
+v11	2	vocab	⑧ 어휘	집과 도시	주거, 가구, 거리의 시설	30	0	3204
+v12	2	vocab	⑧ 어휘	음식과 식사	식재료, 끼니, 맛, 식당 어휘	30	0	2776
+v13	2	vocab	⑧ 어휘	일상의 동사	하루를 말하는 60%를 차지하는 말	34	0	2756
+v14	2	vocab	⑧ 어휘	성격·외모·감정의 형용사	ser와 estar를 가르는 어휘	30	0	3041
+v16	2	vocab	⑧ 어휘	몸과 건강	신체 부위, 증상, 병원에서	30	0	2721
+v17	2	vocab	⑧ 어휘	여행과 교통	공항, 기차, 숙소, 길	30	0	3622
+v18	2	vocab	⑧ 어휘	옷·색·쇼핑	입고, 고르고, 사는 말	30	0	3045
+v19	2	vocab	⑧ 어휘	날씨와 자연	hacer·estar·hay와 날씨 동사	30	0	2311
+v15	2	vocab	⑧ 어휘	시간·빈도·순서의 말	siempre, a menudo, de vez en cuando · antes, después, luego	24	0	2967
+v20	2	vocab	⑧ 어휘	취미·여가·스포츠	jugar al fútbol · hacer deporte · ir de compras · tiempo libre	22	0	3085
+v21	2	vocab	⑧ 어휘	휴대폰·인터넷·기술	el móvil, descargar, la contraseña · 스페인과 중남미의 차이	22	0	2729
+p1	2	phrase	⑨ 실생활 회화	바·식당·시장에서	주문과 계산 · 스페인과 중남미의 식당 문화	0	27	3784
+p10	2	phrase	⑨ 실생활 회화	길 묻기와 교통	낯선 도시에서	0	23	3089
+p11	2	phrase	⑨ 실생활 회화	호텔과 공항	체크인부터 문제 해결까지	0	23	2805
+p12	2	phrase	⑨ 실생활 회화	약속 잡기·초대·거절	만나자고 하고, 받고, 미루기	0	16	2568
+p13	2	phrase	⑨ 실생활 회화	옷 가게와 쇼핑	¿Me lo puedo probar? · 사이즈·색·가격 · 교환과 환불	0	12	3138
+p14	2	phrase	⑨ 실생활 회화	병원과 약국에서	증상 말하기 · 진료 예약 · 약 사기 · 응급 상황	0	12	3059
+r1	2	read	⑩ 읽기·듣기	읽기: Mi abuela	초급 본문 · 두 과거 시제의 역할	0	11	1588
+r10	2	read	⑩ 읽기·듣기	읽기: Un día en Madrid	초급 본문 · 여행 일기	0	12	1413
+r11	2	read	⑩ 읽기·듣기	읽기: Un correo a una amiga	초급 본문 · 친구에게 보내는 메일	0	13	1890
+r13	2	read	⑩ 읽기·듣기	읽기: ¿Quedamos el sábado? (대화)	초급 대화문 · 약속 잡기 · ir a + 원형 · 제안과 거절	0	16	1294
+f1	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 1 · 핵심 동사 ① 시작·생각·몸의 움직임	abrir부터 tirar까지 25개	25	0	1776
+f1b	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 1 · 핵심 동사 ② 기본 동사와 '알다·묻다'	meter 다음: quitar부터 agarrar까지 25개	25	0	1569
+f2	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 2 · 고빈도 명사 ① 생각과 말의 명사	la cosa부터 el hecho까지 25개	25	0	1868
+f2b	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 2 · 고빈도 명사 ② 장소와 물건	la película부터 el tenedor까지 25개	25	0	1576
+f3	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 3 · 형용사 ① 크기·난이도·상태	nuevo부터 blando까지 25개	25	0	1765
+f3b	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 3 · 형용사 ② 느낌·성질·순서	suave부터 anterior까지 25개	25	0	1519
+f4	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 4 · 잇는 말 ① 접속·때·방향	aunque부터 mediante까지 25개	25	0	1953
+f4b	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 4 · 잇는 말 ② 위치 표현과 담화 표현	junto a부터 dentro까지 25개	25	0	1569
+f5	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 5 · 동사 ① 결정·이동·일어남	decidir부터 bastar까지 25개	25	0	1908
+f5b	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 5 · 동사 ② 값·쓰임·상태·소리	costar부터 suspirar까지 25개	25	0	1545
+f6	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 6 · 시간과 수량 ① 단위와 양	la hora부터 ningún까지 25개	25	0	1737
+f6b	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 6 · 시간과 수량 ② 때와 빈도 표현	algún부터 dentro de poco까지 25개	25	0	1512
+f7	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 7 · 직장과 학교	el empleo부터 la carta까지 25개	25	0	1874
+f7b	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 7 · 도시와 교실의 사물	el correo부터 la pizarra까지 25개	25	0	1505
+f8	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 8 · 성격과 감정 ① 형용사와 감정 명사	alegre부터 la sorpresa까지 25개	25	0	2084
+f8b	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 8 · 감정 ② 마음의 말과 감정 동사	la sorpresa 다음: la confianza부터 molestar까지 25개	25	0	1504
+f9	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 9 · 음식 ① 요리와 재료	el almuerzo부터 el marisco까지 25개	25	0	1954
+f9b	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 9 · 음식 ② 식당·부엌·집	la gamba부터 la terraza까지 25개	25	0	1573
+f10	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 10 · 자연 ① 동식물·땅·날씨	el animal부터 la moto까지 25개	25	0	2016
+f10b	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 10 · 교통과 ② 야외 풍경	el camión부터 la brisa까지 25개	25	0	1544
+g6	3	grammar	① 대명사·명령·구문	목적격 대명사 ② lo인가 le인가: "~을"과 "~에게" 고르기	La ayudo. · Le digo la verdad. · Le di el libro a Juan.	7	12	2743
+g6b	3	grammar	① 대명사·명령·구문	대명사 두 개: me lo, te la, se lo	Te lo explico. · ¿Me lo dejas? · Se lo di.	5	11	2166
+g6c	3	grammar	① 대명사·명령·구문	대명사의 자리: comprarlo, lo he visto, el libro lo compré	원형·현재분사 뒤에 붙이기 · 완료형 · 목적어를 앞으로 꺼낼 때	5	13	2382
+g9	3	grammar	① 대명사·명령·구문	명령형 ① tú에게: habla, come, ven, siéntate	친한 사이의 "~해" — 불규칙 8개와 대명사 붙이기	9	13	2560
+g9b	3	grammar	① 대명사·명령·구문	명령형 ② usted에게, 그리고 "~하지 마": pase, no hables	반대 모음 모양 하나로 만드는 명령 — Pase. · No te preocupes. · No se preocupe.	7	14	2762
+g40	3	grammar	① 대명사·명령·구문	관계사 ① que와 lo que: 문장으로 명사를 꾸미기	una amiga que vive en Lima · el libro que compré · lo que dices	5	13	2755
+g40b	3	grammar	① 대명사·명령·구문	관계사 ② 전치사와 함께: en la que, con quien, donde	la casa en la que vivo · el amigo con quien viajé · la ciudad donde nací · Fue Juan quien me llamó	6	11	2502
+g46	3	grammar	① 대명사·명령·구문	비인칭 se와 se 수동: se dice, se venden pisos	"사람들은 ~한다", "~이 ~된다"를 주어 없이 — ¿Cómo se dice…? · ¿Se puede…?	7	12	2479
+g46b	3	grammar	① 대명사·명령·구문	누가 했는지 말하지 않는 다른 방법: dicen que, uno, ser 수동	Dicen que va a llover. · Me han robado el móvil. · Uno nunca sabe. · La puerta está cerrada.	6	13	2565
+g46c	3	grammar	① 대명사·명령·구문	무의지의 se: Se me olvidó, se me cayó	"깜빡했어", "떨어뜨렸어"를 내 탓이 아닌 듯이 — se + me·te·le + 동사	6	12	2503
+g47	3	grammar	① 대명사·명령·구문	전치사와 짝인 동사 ① a·de: empezar a, acordarse de	Empecé a estudiar. · No me acuerdo de su nombre. · Depende de ti. · 전치사 없이 쓰는 buscar, esperar	9	12	2873
+g47b	3	grammar	① 대명사·명령·구문	전치사와 짝인 동사 ② en·con·por: pensar en, soñar con, preocuparse por	¿En qué piensas? · Soñé contigo. · No te preocupes por mí.	9	13	2753
+g48	3	grammar	① 대명사·명령·구문	원형으로 짧게: al llegar, te vi salir, me hizo esperar	al + 원형(~할 때) · 보다·듣다 + 원형 · hacer·dejar + 원형	7	12	2525
+g48b	3	grammar	① 대명사·명령·구문	분사 구문: estando enfermo, terminada la reunión	현재분사로 이유·때·조건을, 과거분사로 "~하고 나서"를 짧게	6	12	2604
+g41	3	grammar	② 시제의 확장	과거완료: había salido — 과거보다 더 앞선 일	Cuando llegué, el tren ya había salido. · Nunca había visto el mar.	7	11	2825
+g41b	3	grammar	② 시제의 확장	과거 네 시제로 이야기하기: 고르는 순서	현재완료·과거완료·단순과거·불완료과거의 자리 — 한 이야기 안에서 함께 쓰기	5	12	2646
+g41c	3	grammar	② 시제의 확장	과거의 동사 묶음: estaba comiendo, iba a salir, acababa de llegar	진행 중이던 일 · 하려던 참 · 막 한 참 · ~하곤 했다 · 그때까지 ~째	7	11	2740
+g7	3	grammar	② 시제의 확장	미래형 ① hablaré, tendré: 약속과 예측	원형 + -é, -ás, -á… · 불규칙 어간 10개 · ir a와 어떻게 다를까	8	11	2588
+g7b	3	grammar	② 시제의 확장	미래형 ② "~겠지": 지금에 대한 추측과 미래완료	Estará en casa. · ¿Qué hora será? · Habrá salido. · Para el viernes habré terminado.	7	12	2514
+g7c	3	grammar	② 시제의 확장	조건법 ① hablaría: 공손하게 부탁하고 바라기	¿Podría…? · ¿Le importaría…? · Me gustaría… — 원형 + -ía	7	11	2719
+g49	3	grammar	② 시제의 확장	조건법 ② 조언과 상상: deberías, yo que tú, me encantaría	Deberías descansar. · Yo que tú, no diría nada. · Con más tiempo, lo haría mejor.	7	12	2631
+g49b	3	grammar	② 시제의 확장	조건법 ③ 과거에서 본 미래: dijo que vendría, serían las tres	조건법 = 과거를 기준으로 한 미래형 · 과거에 대한 추측 · 뉴스의 조건법	7	11	2531
+g42	3	grammar	② 시제의 확장	간접 화법 ① 남의 말 옮기기: dice que…, pregunta si…	Dice que está cansado. · Me pregunta si quiero ir. · Quiere saber dónde vives.	6	11	2703
+g42b	3	grammar	② 시제의 확장	간접 화법 ② 과거로 옮길 때: dijo que estaba cansado	시제가 한 칸 뒤로 — está → estaba, irá → iría · mañana → al día siguiente	6	11	2600
+g8	3	grammar	③ 접속법	접속법 ① 왜 필요할까: quiero que vengas	사실로 단정하지 않는 내용의 동사 모양 — 규칙형과 "주어가 다르면 que + 접속법"	7	11	2663
+g8b	3	grammar	③ 접속법	접속법 ② 불규칙: sea, vaya, esté, sepa, haya, dé	yo 불규칙은 그대로 · 따로 외우는 여섯 · 어간 변화와 철자 바꾸기	7	11	2726
+g43	3	grammar	③ 접속법	접속법 ③ 바라고 시킬 때: te pido que, me recomienda que	바람·부탁·권유·허락·금지 + que + 접속법 · Dice que vengas.	7	12	2662
+g43b	3	grammar	③ 접속법	접속법 ④ 느낌과 평가: me alegro de que, es importante que	기쁘다·싫다·걱정이다 / 중요하다·이상하다 + que + 접속법 · haya venido	7	12	2869
+g43c	3	grammar	③ 접속법	접속법 ⑤ 믿는가, 의심하는가: creo que es / no creo que sea	생각·확신은 직설법, 부정·의심·가능성은 접속법 · a lo mejor, quizás, puede que	7	12	2677
+g44	3	grammar	③ 접속법	접속법 ⑥ 목적과 조건의 접속사: para que, antes de que, sin que	언제나 접속법이 오는 접속사 · 주어가 같으면 para·antes de·sin + 원형	7	11	2867
+g44b	3	grammar	③ 접속법	접속법 ⑦ 때의 접속사: cuando llegues / cuando llego	아직 안 일어난 때는 접속법, 습관·과거는 직설법 — en cuanto, hasta que, después de que	7	12	2801
+g44c	3	grammar	③ 접속법	접속법 ⑧ 뜻에 따라 갈리는 접속사: aunque, como, si	Aunque llueve / Aunque llueva · Como llegues tarde… · si는 직설법 현재만	6	12	2494
+g45	3	grammar	③ 접속법	접속법 ⑨ 관계절: busco un piso que tenga terraza	있는 것은 직설법, 찾는 것·없는 것은 접속법 · donde quieras, lo que quieras	7	12	2634
+g45b	3	grammar	③ 접속법	접속법 ⑩ 바람을 한마디로: ¡Que te vaya bien!, ojalá	인사가 되는 que + 접속법 · ojalá(제발 ~했으면) · Que pase.(들어오라고 하세요)	7	13	2502
+g45c	3	grammar	③ 접속법	접속법 ⑪ 굳은 표현: pase lo que pase, que yo sepa, no es que…	"~든지 간에" · 아무리 ~해도 · 내가 알기로는 · ~라서가 아니라	7	12	2778
+c2	3	confuse	④ 어휘와 구별	헷갈리는 동사 ① "알다·할 수 있다·묻다": saber·conocer·poder, pedir·preguntar	Sé nadar. · Conozco Madrid. · Hoy no puedo. · Pedí un café. · Me preguntó la hora.	9	13	2959
+c2b	3	confuse	④ 어휘와 구별	헷갈리는 동사 ② "가다·오다·가져가다": ir·venir, llevar·traer	기준은 말하는 사람이 있는 곳 — ¡Ya voy! · ¿Qué llevo a la fiesta? · tomar와 coger	8	12	2354
+c2c	3	confuse	④ 어휘와 구별	헷갈리는 동사 ③ 뜻이 많은 동사: quedar, quedarse, dejar	¿Quedamos a las seis? · Te queda bien. · Me quedo en casa. · Dejé las llaves. · devolver	8	12	2506
+c3	3	confuse	④ 어휘와 구별	헷갈리는 작은 말 ① pero와 sino: "하지만"과 "~이 아니라"	Es caro, pero bueno. · No es caro, sino barato. · sino que · no solo… sino también	6	11	2481
+c3b	3	confuse	④ 어휘와 구별	헷갈리는 작은 말 ② ya와 todavía: "벌써·이제는·아직"	Ya he comido. · Ya no fumo. · Todavía vivo aquí. · Todavía no he comido.	8	12	2143
+c3c	3	confuse	④ 어휘와 구별	헷갈리는 작은 말 ③ 양과 범위: mucho mejor, otro, un poco, cada	mucho mejor (✗ muy mejor) · otro café (✗ un otro) · poco / un poco · cada día / todos los días	8	12	2392
+v30	3	vocab	④ 어휘와 구별	B1 어휘: 감정·성격·인간관계	ser와 estar로 갈리는 마음의 말	30	0	3180
+v31	3	vocab	④ 어휘와 구별	B1 어휘: 일·공부·사회	뉴스와 직장에서 쓰는 말	30	0	4756
+v32	3	vocab	④ 어휘와 구별	B1 어휘: 건강과 의료	증상 · 진료 · 약 · 몸의 상태 설명하기	22	6	3090
+v33	3	vocab	④ 어휘와 구별	B1 어휘: 환경·자연·동물	el medio ambiente · el cambio climático · reciclar · 동물과 풍경	20	6	3099
+v34	3	vocab	④ 어휘와 구별	B1 어휘: 미디어·뉴스·사회 문제	la noticia, el periódico · el paro, la desigualdad · 뉴스 읽기의 기초	22	5	2304
+v35	3	vocab	④ 어휘와 구별	B1 어휘: 돈·은행·소비	ahorrar, gastar, prestar · la cuenta, la tarjeta · 물건 사기와 환불	22	5	2910
+v36	3	vocab	④ 어휘와 구별	B1 어휘: 집·집안일·생활 문제	tareas domésticas · averías · el fontanero · 이웃과의 문제	22	5	3410
+c4	3	confuse	④ 어휘와 구별	거짓 친구: librería는 도서관이 아니에요	영어와 닮았지만 뜻이 다른 낱말 — librería, éxito, realizar, embarazada, actualmente	10	11	2713
+c4b	3	confuse	④ 어휘와 구별	영어처럼 말하면 틀리는 표현: tener hambre, cometer un error	영어 be → tener · make a mistake → cometer un error · miss → echar de menos / perder	9	12	2645
+p2	3	phrase	⑤ 실생활 회화	회화의 윤활유: 채움말과 반응	pues, bueno, o sea, es que	0	26	2801
+p20	3	phrase	⑤ 실생활 회화	의견 말하기: 동의·반대·토론	creo que · no creo que · estoy de acuerdo · depende	0	18	3982
+p21	3	phrase	⑤ 실생활 회화	부탁·제안·불평·사과	공손함의 눈금을 조절하는 법	0	18	4840
+p22	3	phrase	⑤ 실생활 회화	전화·메시지·관공서	¿Diga? · Quería pedir cita · Le escribo para…	0	18	4963
+p23	3	phrase	⑤ 실생활 회화	집 구하기와 생활 절차	el alquiler, la fianza, el contrato · empadronarse · 은행·통신 개설	0	11	3268
+r12	3	read	⑥ 읽기·듣기	읽기: La tortilla de mi madre	초급 본문 · 요리법과 명령형 · 가족의 기억	0	13	1853
+r2	3	read	⑥ 읽기·듣기	읽기: La sobremesa	중급 본문 · 문화	0	11	1644
+r20	3	read	⑥ 읽기·듣기	읽기: Mi primer mes en Madrid	B1 본문 · 과거 시제의 교차와 문화 충격	0	15	1416
+r21	3	read	⑥ 읽기·듣기	읽기: El mercado de mi barrio	B1 본문 · 묘사와 변화, 접속법	0	14	1640
+r22	3	read	⑥ 읽기·듣기	읽기: Mi Camino de Santiago	중급 본문 · 순례길 체험기 · 과거 시제의 조합	0	12	1937
+r23	3	read	⑥ 읽기·듣기	읽기: Carta al director	중급 본문 · 독자 투고 · 불평과 제안 · 접속법	0	14	1557
+f11	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 11 · 말하기 동사 ① 의견·설명·약속	opinar부터 rechazar까지 25개	25	0	2220
+f11b	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 11 · 말하기 동사 ② 망설임·추측·인사	negarse부터 discutirse까지 25개	25	0	1527
+f12	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 12 · 경제 ① 돈의 흐름과 산업	el gasto부터 la jornada까지 25개	25	0	1953
+f12b	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 12 · 경제 ② 고용·급여·무역	el turno부터 el consumo까지 25개	25	0	1544
+f13	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 13 · 사회 ① 국가·정치·전쟁	la población부터 la seguridad까지 25개	25	0	1930
+f13b	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 13 · 사회 ② 재난·재판·공론	el peligro부터 la candidatura까지 25개	25	0	1545
+f14	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 14 · 판단 형용사 ① 정도와 적절성	amplio부터 superficial까지 25개	25	0	1908
+f14b	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 14 · 판단 형용사 ② 진위·공정·감탄	real부터 útil까지 25개	25	0	1531
+f15	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 15 · 행동 동사 ① 움직이고 다루기	acompañar부터 equivocarse까지 25개	25	0	1907
+f15b	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 15 · 행동 동사 ② 전치사와 짝짓기	escapar부터 colgar까지 25개	25	0	1547
+f16	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 16 · 몸과 건강 ① 병·치료·몸속	el síntoma부터 la mejilla까지 25개	25	0	2175
+f16b	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 16 · 몸과 건강 ② 얼굴·증상 동사·진료	el labio부터 el análisis까지 25개	25	0	1524
+f17	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 17 · 여행 ① 숙소·일정·공항	el alojamiento부터 el asiento까지 25개	25	0	1823
+f17b	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 17 · 여행 ② 비행·숙박 동사·준비물	el cinturón부터 la reclamación까지 25개	25	0	1500
+f18	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 18 · 연결어 ① 정리하고 잇는 말	en realidad부터 para que까지 25개	25	0	1702
+f18b	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 18 · 연결어 ② 때·양보·의견	en caso de que부터 a lo mejor까지 25개	25	0	1520
+f19	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 19 · 연어 ① hacer와 tener	hacer cola부터 tener éxito까지 25개	25	0	1705
+f19b	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 19 · 연어 ② dar, ir, estar, poner 외	tener sentido 다음: dar un paseo부터 quedar con까지	25	0	1515
+f20	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 20 · 사람 ① 관계와 부르는 말	el dueño부터 el visitante까지 25개	25	0	2157
+f20b	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 20 · 사람 ② 직업과 역할	el espectador부터 el campeón까지 25개	25	0	1548
+f21	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 21 · 추상 명사 ① 태도·능력·과정	la actitud부터 el proceso까지 25개	25	0	1883
+f21b	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 21 · 추상 명사 ② 결과·가치·판단	el resultado부터 el cumplimiento까지 25개	25	0	1562
+f22	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 22 · 학술·업무 동사 ① 분석하고 만들기	analizar부터 representar까지 25개	25	0	1671
+f22b	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 22 · 학술·업무 동사 ② 풀고 드러내기	resolver부터 radicar까지 25개	25	0	1546
+r101	3	read	⑨ 읽기 확장	읽기: La jornada continua	중급 본문 · 신문 기사	14	18	1081
+r102	3	read	⑨ 읽기 확장	읽기: La tortilla	중급 본문 · 단편 이야기	15	18	1048
+r103	3	read	⑨ 읽기 확장	읽기: Las doce uvas	중급 본문 · 이메일	14	20	1085
+g10	4	grammar	① 고급 문법	접속법 과거 ① 모양과 과거의 바람: hablara, tuviera — Quería que vinieras	단순과거 ellos형에서 -ron → -ra · 주절이 과거면 접속법도 과거 · -se형은 알아보기만	7	13	3242
+g10b	4	grammar	① 고급 문법	접속법 과거 ② 지금과 반대되는 가정: Si tuviera tiempo, iría	si + 접속법 과거, 귀결절은 조건법 · 일어날 것 같지 않은 미래 · si 뒤에 쓰지 않는 모양	6	15	2983
+g10c	4	grammar	① 고급 문법	접속법 과거 ③ 바람과 공손: Ojalá tuviera, ¡Quién pudiera!, Quisiera	ojalá + 접속법 과거(이루기 어려운 바람) · ¡Quién + 접속법 과거! · 가장 공손한 quisiera	6	11	2835
+g50	4	grammar	① 고급 문법	접속법의 시제 ① 네 칸 고르기: haga, haya hecho, hiciera, hubiera hecho	주절이 현재인가 과거인가 × 그 일이 같은 때인가 앞선 때인가 · 접속법 과거완료 만들기	6	12	2840
+g50b	4	grammar	① 고급 문법	접속법의 시제 ② 조건법 주절과 전하는 말: Me gustaría que vinieras, Dijo que vinieras	조건법 뒤에는 접속법 과거 · 시킨 말은 접속법으로 옮긴다 · 지금도 유효하면 현재도 가능	6	12	3150
+g51	4	grammar	① 고급 문법	과거와 반대되는 가정: Si lo hubiera sabido, habría venido	si + 접속법 과거완료, 조건완료 · 섞어 쓰는 가정 · de haberlo sabido · 후회의 말	6	14	3117
+g51b	4	grammar	① 고급 문법	마치 ~인 것처럼: como si, ¡Ni que fuera…!, como si nada	como si + 접속법 과거·과거완료 · ¡Ni que + 접속법 과거!(누가 보면 ~인 줄 알겠네) · hacer como si	6	13	2999
+g51c	4	grammar	① 고급 문법	si 없이 조건 말하기: siempre que, por si, de ser así	조건의 접속사 넓히기 · por si(혹시 ~할지 모르니) · de + 원형, con + 원형, 명령형 + y/o	7	14	3496
+g50c	4	grammar	① 고급 문법	접속법 더 보기: el hecho de que, quienquiera que, la mejor que haya visto	사실이어도 접속법 — 화제로 삼는 que절 · -quiera que · 최상급 뒤의 접속법 · 굳은 기원	6	13	3291
+g52	4	grammar	① 고급 문법	접속사 심화 ① 양보: aunque lloviera, por muy difícil que sea, y eso que	aunque의 네 모양 · a pesar de que, si bien, aun cuando · ~하든 ~하든: tanto si… como si	8	15	3494
+g52b	4	grammar	① 고급 문법	접속사 심화 ② 이유와 결과: ya que, de tanto, de ahí que, de modo que	이유는 자리와 '아는 이유인가'로 고른다 · 결과의 문체 눈금 · de modo que의 두 뜻 · de ahí que + 접속법	8	14	3373
+g52c	4	grammar	① 고급 문법	접속사 심화 ③ 목적과 때: a fin de que, no sea que, nada más llegar, a medida que	격식 있는 목적 · '~하지 않도록' no sea que · 하자마자와 ~함에 따라 · 과거 문맥의 접속법	7	14	3263
+g53	4	grammar	① 고급 문법	담화 표지 ① 글을 짜는 말: además, sin embargo, en cambio, es más	덧붙이기 · 대조와 반박 · 순서와 마무리 — sin embargo와 en cambio 구별	8	14	3396
+g53b	4	grammar	① 고급 문법	담화 표지 ② 화제·바꿔 말하기·태도: en cuanto a, es decir, de hecho, por lo visto	화제 꺼내기와 바꾸기 · 풀어 말하기와 예 들기 · de hecho와 en realidad · seguramente는 '아마'	8	14	3132
+g53c	4	grammar	① 고급 문법	담화 표지 ③ 대화의 말: pues, bueno, a ver, vamos, ¿vale?	대답 열기와 망설이기 · 이어 가기와 정리하기 · 확인과 반응 — 글에는 쓰지 않는 말	8	15	2787
+g54	4	grammar	① 고급 문법	중성 lo ① lo bueno, lo importante es que…, lo de ayer	lo + 형용사 = ~한 점·~한 것 · lo … es que + 직설법/접속법 · lo de + 명사 = 그 ~ 일	8	12	2920
+g54b	4	grammar	① 고급 문법	중성 lo ② "얼마나 ~한지": lo cansada que estoy, lo cual, Sí, lo estoy	lo + 형용사·부사 + que(형용사는 명사에 일치) · 문장을 받는 lo que·lo cual · ser·estar 뒤를 받는 lo · lo가 든 관용구	7	13	3148
+g54c	4	grammar	① 고급 문법	강조 구문: Fue Juan quien llamó, Lo que necesito es…	분열문 — 강조하는 것에 맞는 관계사 · 관계절을 앞으로 · 전치사는 양쪽에 · sí que, mismo, ni siquiera	8	14	3006
+g56	4	grammar	① 고급 문법	어순과 정보 구조: 아는 것은 앞에, 새것은 뒤에	Ha llamado tu madre · 주어가 뒤로 가는 동사 · 화제화와 대명사 중복 · 대명사 없는 초점 · 형용사의 자리	6	14	2915
+g55	4	grammar	① 고급 문법	비교 심화 ① ~할수록, 점점, 생각보다: cuanto más, cada vez más, de lo que	cuanto más… más…(cuanto의 일치, 앞일은 접속법) · cada vez más · más de lo que + 절 · no… más que와 no… más de	7	15	2988
+g55b	4	grammar	① 고급 문법	비교 심화 ② 두 배, 똑같이, 단연 최고: el doble que, igual de, con mucho	배수와 비율 · tanto como, igual de, el mismo… que, tal como · 최상급의 강조와 문어의 óptimo·pésimo	8	14	3155
+g57	4	grammar	① 고급 문법	전치사 심화 ① a와 de: a diez kilómetros, la chica de los ojos verdes	a — 도착점·거리·가격·빈도·나이·방식 · de — 특징·재료·원인 · de — 역할·상태·때	8	14	2766
+g57b	4	grammar	① 고급 문법	전치사 심화 ② en과 con, 뜻을 바꾸는 전치사, 복합 전치사	en — 기간 안에·수단·방식 · con — 도구·태도·관계·조건 · pensar en/de, dar con · a pesar de, a partir de	8	15	3094
+g11	4	grammar	① 고급 문법	우언법 ① 원형과 함께: ponerse a, echarse a, acabar por, llegar a	시작의 뉘앙스 · 끝과 결과 · 막 ~하려던 참 · 의무와 추측의 haber de, tener que haber	8	15	3153
+g11b	4	grammar	① 고급 문법	우언법 ② 분사와 함께: voy entendiendo, llevo sin dormir, tengo hechas las maletas	ir·venir·andar·quedarse + 현재분사 · llevar sin / seguir sin · tener·llevar·dejar·dar por + 과거분사(목적어 일치)	8	14	3242
+g11c	4	grammar	① 고급 문법	수동 표현 고르기: fue pintado, se venden, me han robado, la paella la hizo…	ser + 분사(격식·보도) · se 수동(가장 흔함) · 3인칭 복수(구어) · 목적어 앞세우기 · estar + 분사는 결과 상태	6	13	2877
+i1	4	idiom	② 어휘와 관용 표현	관용구와 속담	modismos y refranes	24	10	2451
+v40	4	vocab	② 어휘와 관용 표현	조어법: 접두사·접미사로 어휘 늘리기	des- · re- · -ción · -ito · -azo · -ería	30	0	9285
+i2	4	idiom	② 어휘와 관용 표현	기본 동사의 관용구	dar · echar · poner · hacer · tener · quedar · llevar · pasar	30	0	7513
+v41	4	vocab	② 어휘와 관용 표현	B2 어휘: 정치·법·행정	el Gobierno, las elecciones · la ley, el juicio · 공공 절차	22	5	3773
+v42	4	vocab	② 어휘와 관용 표현	B2 어휘: 과학·기술·연구	la investigación, el estudio · la inteligencia artificial · 데이터와 실험	22	5	3598
+v43	4	vocab	② 어휘와 관용 표현	B2 어휘: 예술·문학·문화	la obra, el cuadro, la novela · 평가하고 감상 말하기	22	5	3750
+v44	4	vocab	② 어휘와 관용 표현	B2 어휘: 비즈니스·직장·마케팅	la empresa, el cliente, las ventas · 회의와 프로젝트의 말	22	5	4019
+v45	4	vocab	② 어휘와 관용 표현	B2 어휘: 추상 명사와 평가의 말	-ción, -dad, -miento, -eza · 명사화로 글의 격을 높이기	22	5	4282
+i4	4	idiom	② 어휘와 관용 표현	관용구 ②: 몸과 동물	no tener dos dedos de frente · estar como pez en el agua	22	0	2855
+c5	4	confuse	② 어휘와 관용 표현	헷갈리는 동사 ④ 보다·듣다·느끼다: ver·mirar, oír·escuchar, sentir·sentirse	저절로 들어오나, 일부러 향하나 · observar, contemplar, fijarse en · sentir + 명사, sentirse + 형용사	8	14	2866
+c5b	4	confuse	② 어휘와 관용 표현	헷갈리는 동사 ⑤ 기억하다·말하다: recordar·acordarse de, decir·hablar·contar	recordar algo / acordarse de algo · recordar a(상기시키다, 닮다) · decir·hablar·contar·charlar·comentar	8	15	3115
+c5c	4	confuse	② 어휘와 관용 표현	헷갈리는 동사 ⑥ 바꾸다와 되다: cambiar de, ponerse, volverse, hacerse, quedarse	cambiar / cambiar de / mudarse / convertir · 변화의 성격으로 고르는 '되다' — 일시적, 성격, 노력, 결과, 변신	8	14	3089
+p30	4	phrase	③ 실생활: 직장과 격식	면접·회의·격식 있는 말하기	usted의 세계에서 쓰는 정형 표현	0	18	6765
+p31	4	phrase	③ 실생활: 직장과 격식	비즈니스 협상과 회의 진행	propuesta · contraoferta · llegar a un acuerdo · 회의를 이끄는 말	0	11	3268
+p32	4	phrase	③ 실생활: 직장과 격식	학술 발표와 질의응답	la ponencia · el objetivo de este trabajo · 질문하고 답하기	0	10	3846
+r30	4	read	④ 읽기·듣기	읽기: ¿Trabajar para vivir o vivir para trabajar?	B2 논설문 · 주장과 반론의 구조	0	14	1723
+r31	4	read	④ 읽기·듣기	읽기: El español, una lengua de muchas voces	B2 설명문 · 스페인어의 다양성	0	14	1817
+r32	4	read	④ 읽기·듣기	읽기: La España vaciada	고급 본문 · 르포 · 인구 소멸과 지역 · 통계와 인용	0	14	1759
+r33	4	read	④ 읽기·듣기	읽기: Entrevista — Traducir entre dos mundos	고급 본문 · 인터뷰 · 한국어-스페인어 번역가	0	15	1958
+f23	4	vocab	Ⓦ 빈도 어휘	빈도 어휘 23 · 고급 형용사 ① 판단하고 평가하기	ambiguo부터 tácito까지 25개	25	0	2090
+f23b	4	vocab	Ⓦ 빈도 어휘	빈도 어휘 23 · 고급 형용사 ② 상황과 성격 묘사	vigente부터 tedioso까지 25개	25	0	1694
+f24	4	vocab	Ⓦ 빈도 어휘	빈도 어휘 24 · 고급 동사 ① 법·행정과 논증	abarcar부터 discernir까지 25개	25	0	2176
+f24b	4	vocab	Ⓦ 빈도 어휘	빈도 어휘 24 · 고급 동사 ② 사회·정책을 말하는 동사	eludir부터 desmentir까지 25개	25	0	1797
+f25	4	vocab	Ⓦ 빈도 어휘	빈도 어휘 25 · 시사·분석 명사 ① 틀과 규모	coyuntura부터 alcance까지 25개	25	0	1739
+f25b	4	vocab	Ⓦ 빈도 어휘	빈도 어휘 25 · 시사·분석 명사 ② 추세와 논란	eco부터 menoscabo까지 25개	25	0	1605
+f26	4	vocab	Ⓦ 빈도 어휘	빈도 어휘 26 · 관용 표현 ① 태도와 방식	andarse por las ramas부터 a la ligera까지 25개	25	0	1952
+f26b	4	vocab	Ⓦ 빈도 어휘	빈도 어휘 26 · 관용 표현 ② 곤란과 책임	no dar abasto부터 a diestro y siniestro까지 25개	25	0	1609
+f27	4	vocab	Ⓦ 빈도 어휘	빈도 어휘 27 · 감정·심리 ① 감정의 이름	desasosiego부터 pudor까지 25개	25	0	1917
+f27b	4	vocab	Ⓦ 빈도 어휘	빈도 어휘 27 · 감정·심리 ② 상태와 동사	recelo부터 entristecer까지 25개	25	0	1568
+f28	4	vocab	Ⓦ 빈도 어휘	빈도 어휘 28 · 법·행정 ① 법령과 재판	normativa부터 cláusula까지 25개	25	0	1665
+f28b	4	vocab	Ⓦ 빈도 어휘	빈도 어휘 28 · 정치 ② 선거·의회·정부	padrón부터 precepto까지 25개	25	0	1540
+f29	4	vocab	Ⓦ 빈도 어휘	빈도 어휘 29 · 환경·과학·기술 ① 환경과 에너지	yacimiento부터 ciberseguridad까지 25개	25	0	1848
+f29b	4	vocab	Ⓦ 빈도 어휘	빈도 어휘 29 · 환경·과학·기술 ② 정보 기술과 과학	software부터 huella까지 25개	25	0	1517
+f30	4	vocab	Ⓦ 빈도 어휘	빈도 어휘 30 · 문화 ① 글·영화·미술	relato부터 acuarela까지 25개	25	0	1651
+f30b	4	vocab	Ⓦ 빈도 어휘	빈도 어휘 30 · 문화 ② 음악·공연·축제	grabado부터 ensayo general까지 25개	25	0	1525
+f31	4	vocab	Ⓦ 빈도 어휘	빈도 어휘 31 · 사회·가치 ① 정체성과 차별	desarraigo부터 integración까지 25개	25	0	1760
+f31b	4	vocab	Ⓦ 빈도 어휘	빈도 어휘 31 · 사회·가치 ② 덕목과 부정행위	diversidad부터 decoro까지 25개	25	0	1568
+f32	4	vocab	Ⓦ 빈도 어휘	빈도 어휘 32 · 접속법 표현 ① 가능성과 평가	ojalá부터 pedir que까지 25개	25	0	1948
+f32b	4	vocab	Ⓦ 빈도 어휘	빈도 어휘 32 · 접속법 표현 ② 요구·허락·양보	exigir que부터 digan lo que digan까지 25개	25	0	1544
+r104	4	read	⑨ 읽기 확장	읽기: La cocinera de Oaxaca	중상급 본문 · 인터뷰	15	24	1157
+r105	4	read	⑨ 읽기 확장	읽기: Tú, vos y usted	중상급 본문 · 설명문(언어·사회)	13	24	1101
+r106	4	read	⑨ 읽기 확장	읽기: La sobremesa	중상급 본문 · 수필·칼럼	13	24	1044
+g60	5	grammar	① 문체와 고급 문법	시제의 양태 ① 미래와 조건법: Será muy listo, pero…, habría confesado	추측의 체계 · 양보·놀람·명령의 미래 · 소문의 조건법과 겸양의 조건법	7	14	2742
+g60b	5	grammar	① 문체와 고급 문법	시제의 양태 ② 불완료과거와 현재: ¿Cómo te llamabas?, Iba a llamarte, Por poco me caigo	부드럽게 하는 불완료과거 · 확인하고 상상하는 불완료과거 · 이야기·명령·미래의 현재	7	14	2788
+g60c	5	grammar	① 문체와 고급 문법	법의 미묘한 선택: Entiendo que estés enfadado, ¿No crees que tiene razón?	같은 동사의 두 뜻(entender, insistir, temer, suponer) · 의문·부정에서의 법 · 같은 사실을 어디에 놓나	7	13	3374
+g61	5	grammar	① 문체와 고급 문법	우언법 심화 ① no acabar de, venir a, pasar a — 그리고 deber·poder의 시제	뉘앙스를 더하는 원형 우언법 · deberías haber(했어야 했는데) · pudo / podía / podría haber	8	15	3484
+g61b	5	grammar	① 문체와 고급 문법	우언법 심화 ② 분사와 문어의 피동: salir ganando, te tengo dicho, se vio obligado	salir·empezar + 현재분사 · estar siendo + 분사 · ir·andar·seguir·traer + 과거분사 · verse·resultar·quedar + 분사	8	15	3330
+g62	5	grammar	① 문체와 고급 문법	지역 변이 ① 발음과 2인칭: seseo, yeísmo, vos querés	스페인과 아메리카의 발음 차이 · tú·vos·usted·vosotros·ustedes 지도 · 리오플라텐세 voseo 활용	8	12	2894
+g62b	5	grammar	① 문체와 고급 문법	지역 변이 ② 문법과 어휘: leísmo, recién llegué, ahorita, coche·carro·auto	leísmo와 정중의 le · 과거 시제의 선호 · 아메리카의 recién, ahorita, nomás, qué tan · 어휘 지도와 조심할 낱말	8	14	3088
+g63	5	grammar	① 문체와 고급 문법	문어의 시제와 법: 역사적 현재, -ra형 과거완료, 접속법 미래	역사서의 현재와 미래 · 관계절의 -ra(=había + 분사) · 서사의 불완료과거 · fuere, infringiere — 알아보는 것이 목표	7	14	3319
+g64	5	grammar	① 문체와 고급 문법	논설문 ① 구성과 단락: 도입·본론·결론, 주제문	논지(tesis)를 도입에서 밝히기 · 한 단락 = 한 논거(주제문 → 근거 → 소결) · 결론에서 하지 않을 것	8	12	3149
+g64b	5	grammar	① 문체와 고급 문법	논설문 ② 논증과 반론: Hay quienes sostienen que…, Si bien es cierto que…	논거를 세우는 기법 · 반론 소개 → 일부 인정 → 반박 · 비인칭·명사화로 객관적으로	8	14	3466
+g65	5	grammar	① 문체와 고급 문법	격식 문체 ① 공문·신청서·서신: por la presente, EXPONE·SOLICITA, Sin otro particular	행정 문체의 특징 · 신청서(instancia)의 틀 · 공적 서신의 시작과 맺음 · 일상어와 행정어	8	12	3253
+g65b	5	grammar	① 문체와 고급 문법	격식 문체 ② 법률·계약 문서: a tenor de, sin perjuicio de, correrá a cargo de	법률 정형구 · 계약서의 구조(REUNIDOS, EXPONEN, CLÁUSULAS) · 의무·금지·부담의 표현	8	12	3490
+v50	5	vocab	② 어휘와 표현	C1 어휘: 연어와 격식 동사	함께 다니는 낱말을 알아야 자연스럽다	30	0	6876
+i3	5	idiom	② 어휘와 표현	속담과 굳은 표현	refranes: 반만 말해도 통하는 말	26	0	6076
+v51	5	vocab	② 어휘와 표현	C1 어휘: 스페인과 중남미의 어휘 차이	coche/carro, ordenador/computadora, coger/tomar · 오해를 피하는 지도	18	4	3083
+v52	5	vocab	② 어휘와 표현	C1 어휘: 구어·속어·젊은이의 말	flipar, currar, molar · 강조와 감탄 · 이해는 하되 신중하게 쓰기	20	5	3831
+v53	5	vocab	② 어휘와 표현	C1 어휘: 어원으로 넓히는 학술 어휘	라틴어·그리스어 어근 · 아랍어 차용어 · 단어 가족	20	4	4078
+i5	5	idiom	② 어휘와 표현	관용구 ③: 음식·색·숫자의 표현	ser pan comido · ponerse rojo · ni a la de tres · 중남미 관용구	22	0	2603
+r3	5	read	③ 읽기·듣기	읽기: Elogio de la lentitud al leer	고급 본문 · 수필	0	8	1220
+r40	5	read	③ 읽기·듣기	읽기: La memoria de las cocinas	C1 수필 · 감각적 묘사와 긴 문장의 호흡	0	14	1701
+r41	5	read	③ 읽기·듣기	읽기: Columna — El elogio del aburrimiento	C1 신문 칼럼 · 아이러니와 논증	0	15	1937
+r42	5	read	③ 읽기·듣기	읽기: Cuento — El último tren	최고급 본문 · 단편 소설 · 서사 시제와 문학적 묘사	0	15	1735
+r43	5	read	③ 읽기·듣기	읽기: Columna — Las palabras que se pierden	최고급 본문 · 신문 칼럼 · 언어와 기억 · 논증과 수사	0	13	2040
+r44	5	read	③ 읽기·듣기	읽기: 고전 — Don Quijote, capítulo I	최고급 본문 · 세르반테스 『돈키호테』 첫 장 (1605) 원문 발췌	0	7	1788
+p40	5	phrase	④ 고급 말하기	연설·축사·건배사	el discurso, el brindis · 결혼식·송별회·시상식의 말	0	10	2774
+f33	5	vocab	Ⓦ 빈도 어휘	빈도 어휘 33 · 문어 동사 ① 사건·침해·판단	abolir부터 dotar까지 25개	25	0	1922
+f33b	5	vocab	Ⓦ 빈도 어휘	빈도 어휘 33 · 문어 동사 ② 논쟁·대응·전망	enaltecer부터 yacer까지 25개	25	0	1538
+f34	5	vocab	Ⓦ 빈도 어휘	빈도 어휘 34 · 문어 형용사 ① 긴급함과 가치	acuciante부터 procaz까지 25개	25	0	1837
+f34b	5	vocab	Ⓦ 빈도 어휘	빈도 어휘 34 · 문어 형용사 ② 장면과 인물	quimérico부터 adusto까지 25개	25	0	1565
+f35	5	vocab	Ⓦ 빈도 어휘	빈도 어휘 35 · 문어 표현 ① 전치사구와 강조	en aras de부터 no en vano까지 25개	25	0	2031
+f35b	5	vocab	Ⓦ 빈도 어휘	빈도 어휘 35 · 문어 표현 ② 접속과 결론	ni que decir tiene부터 a efectos de까지 25개	25	0	1532
+f36	5	vocab	Ⓦ 빈도 어휘	빈도 어휘 36 · 금융·경제 ① 위기와 시장	quiebra부터 prima de riesgo까지 25개	25	0	1826
+f36b	5	vocab	Ⓦ 빈도 어휘	빈도 어휘 36 · 금융·경제 ② 재정과 재무	deuda pública부터 ganancia de capital까지 25개	25	0	1569
+f37	5	vocab	Ⓦ 빈도 어휘	빈도 어휘 37 · 인문 개념어 ① 논증과 사상	acepción부터 antítesis까지 25개	25	0	1840
+f37b	5	vocab	Ⓦ 빈도 어휘	빈도 어휘 37 · 인문 개념어 ② 수사와 언어	síntesis부터 registro까지 25개	25	0	1503
+f38	5	vocab	Ⓦ 빈도 어휘	빈도 어휘 38 · 문어 부사구 ① 예스러운 말과 방식	otrora부터 a priori까지 25개	25	0	1617
+f38b	5	vocab	Ⓦ 빈도 어휘	빈도 어휘 38 · 문어 부사구 ② 라틴어와 논평	a posteriori부터 de por sí까지 25개	25	0	1511
+f39	5	vocab	Ⓦ 빈도 어휘	빈도 어휘 39 · 속담 ① 성격과 처신	Camarón부터 Obras son amores까지 25개	25	0	1898
+f39b	5	vocab	Ⓦ 빈도 어휘	빈도 어휘 39 · 속담 ② 선택과 결과	A buen entendedor부터 Quien ríe el último까지 25개	25	0	1639
+f40	5	vocab	Ⓦ 빈도 어휘	빈도 어휘 40 · 보도 연어 ① 공개·결정·대립	abrir diligencias부터 hacer frente a까지 25개	25	0	1897
+f40b	5	vocab	Ⓦ 빈도 어휘	빈도 어휘 40 · 보도 연어 ② 결과와 흐름	tomar medidas부터 ante까지 25개	25	0	1529
+r107	5	read	⑨ 읽기 확장	읽기: La España vaciada no es un destino	고급 본문 · 의견문(칼럼)	15	30	1195
+r108	5	read	⑨ 읽기 확장	읽기: Mesa redonda sobre el turismo	고급 본문 · 대담(토론)	13	30	1127

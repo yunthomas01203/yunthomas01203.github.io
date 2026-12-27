@@ -9,3 +9,4 @@ LL.course({ id: 'es', name: '스페인어', native: 'Español', tts: 'es-ES', sa
   levels: ['입문 (소리·첫 문장)', '초급 (A1~A2)', '중급 (B1)', '중상급 (B2 지향)', '고급 (C1 지향)'] });
 LL.course({ id: 'ru', name: '러시아어', native: 'Русский', tts: 'ru-RU', sample: 'Здравствуйте!',
   levels: ['입문 (문자·첫 문장)', '초급 (A1~A2)', '중급 (B1)', '중상급 (B2 지향)', '고급 (C1 지향)'] });
+LL.course({ id: 'de', name: '독일어', native: 'Deutsch', tts: 'de-DE', sample: 'Guten Tag! Wie geht es Ihnen?', levels: ['입문 (소리·첫 문장)', '초급 (A1~A2)', '중급 (B1)', '중상급 (B2 지향)', '고급 (C1 지향)'] });

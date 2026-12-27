@@ -2,30 +2,37 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Lingua Atlas — 깊이 있는 언어 학습</title>
-<meta name="description" content="영어·일본어·중국어·스페인어·러시아어를 문자부터 고급 표현까지 체계적으로 학습합니다.">
-<meta name="theme-color" content="#eef2f0" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0e1820" media="(prefers-color-scheme: dark)">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>외국어학습</title>
+<meta name="description" content="영어·일본어·중국어·스페인어·러시아어·독일어를 전혀 모르는 상태에서 원어민 수준의 과업 수행까지, 10단계 130유닛으로 배우는 앱">
+<meta name="theme-color" content="#14161a">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="icon.svg">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=IBM+Plex+Sans+KR:wght@400;500;600&family=Noto+Serif:wght@400;600&family=Noto+Serif+JP:wght@400;600&family=Noto+Serif+SC:wght@400;600&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/app.css">
 </head>
 <body>
-<div id="app"><noscript>이 앱은 자바스크립트가 필요합니다.</noscript></div>
-<script src="js/core.js"></script>
+<noscript>이 앱은 자바스크립트가 필요해요.</noscript>
+<script src="js/ll.js"></script>
+<script src="js/state.js"></script>
+<script src="js/fsrs.js"></script>
+<script src="js/units.js"></script>
+<script src="js/defs.js"></script>
 <script src="js/courses.js"></script>
 <script src="js/terms.js"></script>
-<script src="js/manifest.js"></script>
 <script src="js/morph.js"></script>
-<script src="js/extra.js"></script>
+<script src="js/manifest.js"></script>
+<script src="js/vocab.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/app.js"></script>
+<script src="js/v_today.js"></script>
+<script src="js/v_course.js"></script>
+<script src="js/v_vocab.js"></script>
+<script src="js/v_speak.js"></script>
+<script src="js/v_more.js"></script>
 <script src="firebase-config.js"></script>
 <script src="js/sync.js"></script>
-<script src="js/app.js"></script>
+<script>FL.boot();</script>
 </body>
 </html>

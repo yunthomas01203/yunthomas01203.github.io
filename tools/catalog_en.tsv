@@ -1,0 +1,307 @@
+id	lv	t	unit	title	sub	items	ex	body
+b1	1	script	① 글자·인사·첫 문장	알파벳 26자: 글자 이름과 대·소문자	에이·비·씨 — 내 이름 철자 불러 주기	15	6	2133
+b2	1	phrase	① 글자·인사·첫 문장	첫인사: Hello, Thank you, Sorry	만날 때·헤어질 때·고마울 때·미안할 때	14	10	2052
+s1	1	script	① 글자·인사·첫 문장	모음 ① 짧은 모음 다섯: a·e·i·o·u	cat·bed·sit·hot·cup — 입을 얼마나 벌리나	15	7	2081
+b3	1	grammar	① 글자·인사·첫 문장	나는 ~예요: I am으로 첫 문장	영어 문장의 생김새 — 주어가 먼저, 동사가 둘째	13	10	1982
+s1b	1	script	① 글자·인사·첫 문장	모음 ② 긴 모음과 미끄러지는 모음	sheep과 ship, pool과 pull, name·time·home	15	8	2170
+b4	1	grammar	① 글자·인사·첫 문장	이것·저것: This is, That is, It is	You are(너는 ~예요)와 my(나의)·your(너의)	15	11	1847
+s2	1	script	② 소리와 기본 문장	자음 ① R과 L, F와 P, V와 B	혀가 닿는가, 윗니가 입술에 닿는가	15	8	1909
+b5	1	vocab	② 소리와 기본 문장	숫자 ① 0부터 12까지	전화번호 불러 주기와 "It's seven."(7시예요)	15	8	1844
+b6	1	grammar	② 소리와 기본 문장	아니에요·~예요?: not과 질문 만들기	I'm not ~ · Are you ~? · 짧은 대답 Yes, I am.	7	11	2238
+s2b	1	script	② 소리와 기본 문장	자음 ② TH·Z·SH, 그리고 끝소리 살리기	think와 sink, see와 she — 끝에 "으"를 붙이지 않기	15	9	1995
+b7	1	grammar	② 소리와 기본 문장	있어요·없어요: There is, There are	"근처에 은행이 있어요" — 어딘가에 있다는 there is	11	9	1968
+b8	1	grammar	② 소리와 기본 문장	좋아해요·원해요·있어요: I like, I want, I have	"~을/를"의 자리(목적어)와 공손한 부탁 Can I have ~?	12	10	2182
+s3	1	script	③ 리듬과 질문	강세와 리듬: 센 박자와 약한 박자	단어 속 센 음절, 문장 속 센 단어 — 약한 "어"(슈와 /ə/)	15	8	2112
+b9	1	vocab	③ 리듬과 질문	숫자 ② 13부터 100까지: 나이와 값	thirteen과 thirty는 강세로 구별 — "I'm 25." "It's 15 dollars."	15	9	1926
+b10	1	grammar	③ 리듬과 질문	무엇·어디·누구: What, Where, Who, How	의문사 + be동사 — "What's this?" "Where are you from?"	8	10	2082
+s5	1	script	③ 리듬과 질문	억양: 끝을 내릴까, 올릴까	평서문·의문사 질문은 ↘, Yes/No 질문은 ↗ — Sorry?↗와 Sorry.↘	0	10	1831
+s4	1	script	④ 철자와 이어 말하기	철자와 발음 ① 모음 글자: 짧은 소리와 끝 e	hat과 hate, kit와 kite — 모음 두 개가 나란히 오면	15	8	2207
+s4b	1	script	④ 철자와 이어 말하기	철자와 발음 ② 자음 짝과 소리 없는 글자	sh·ch·ph·ck·wh, c와 g의 두 소리, know의 k	15	8	2155
+s3b	1	script	④ 철자와 이어 말하기	이어 말하기: 연음과 미국식 T	an apple은 [어내플], water는 [워러r] — 원어민 말이 뭉개지는 이유	10	9	1926
+g10	2	grammar	① be동사와 현재형	be동사 정리: 나·너·그·그녀·우리·그들	he, she, we, they와 am·is·are — 축약·부정·질문까지 한 표로	10	11	2007
+g10b	2	grammar	① be동사와 현재형	대명사 ② "~을/를"과 "~의": me·him, my·his	I → me → my — 자리에 따라 모양이 바뀌는 대명사	12	10	1978
+g11	2	grammar	① be동사와 현재형	일반동사 현재형: She likes — 3인칭 단수 -s	주어가 그·그녀·그것이면 동사 끝에 -s, have는 has	10	10	1963
+g11b	2	grammar	① be동사와 현재형	don't와 Do you ~?: 일반동사의 부정과 질문	도우미 do/does — Does she work here? · 명령문과 Don't ~!	11	11	2128
+g11c	2	grammar	① be동사와 현재형	습관 말하기: always, usually, sometimes, never	현재형이 나타내는 것(습관·사실·시간표)과 빈도 부사의 자리	12	10	2151
+g12	2	grammar	① be동사와 현재형	의문사 질문 ②: What do you do? Where does she live?	일반동사로 내용 묻기 — 주어를 묻는 Who knows?	8	11	2185
+g12b	2	grammar	① be동사와 현재형	얼마나·어느·누구의: How long, Which, Whose	How + 형용사로 기간·거리·개수 묻기, 고르는 Which, 주인을 묻는 Whose	10	10	2159
+g13	2	grammar	② 명사와 꾸밈말	명사의 복수형: book → books, child → children	-s·-es·-ies·-ves 붙이는 법, 불규칙 복수, 늘 복수인 명사	13	10	1986
+g13b	2	grammar	② 명사와 꾸밈말	's와 of, these와 those: '~의'와 '이것들·저것들'	Tom's car, my parents' house, the end of the movie	10	11	1958
+g2	2	grammar	② 명사와 꾸밈말	관사 ① a와 the: 처음 말할 때와 서로 알 때	a/an은 '어떤 하나', the는 '바로 그것' — 한국어에 없는 표시	10	10	1975
+g2b	2	grammar	② 명사와 꾸밈말	관사 ② 관사를 쓰지 않을 때	일반적인 것 · 식사·운동·언어 · go to school · 이름 앞의 the	12	12	2244
+g3	2	grammar	② 명사와 꾸밈말	셀 수 있는 명사와 셀 수 없는 명사	a book·two books / water·money·information — informations ✗	13	11	2114
+g3b	2	grammar	② 명사와 꾸밈말	얼마나 많이: many, much, a lot of, some, any	셀 수 있는 것과 없는 것에 맞춰 고르는 수량 표현	12	12	2033
+g14	2	grammar	② 명사와 꾸밈말	형용사와 부사: a careful driver, drive carefully	명사를 꾸미는 말과 동사를 꾸미는 말 — -ly, good과 well, look + 형용사	13	11	2165
+g14b	2	grammar	② 명사와 꾸밈말	비교하기: bigger than, the biggest	-er/more, -est/most, 불규칙 better·best, 훨씬 = much	12	11	1995
+g4	2	grammar	② 명사와 꾸밈말	장소의 전치사: in, on, at	안에(in)·표면에(on)·그 지점에(at) — 버스는 on, 택시는 in	13	12	1848
+g15	2	grammar	② 명사와 꾸밈말	시각과 요일: It's ten thirty. It's Monday.	디지털 방식과 past·to 방식, a.m./p.m., 일주일 일곱 날	15	11	2180
+g15b	2	grammar	② 명사와 꾸밈말	달·날짜·서수: May third, the first day	순서를 나타내는 수(서수), 날짜와 연도 읽기, 미국식과 영국식	14	9	2076
+g4b	2	grammar	② 명사와 꾸밈말	시간의 전치사: at 7, on Monday, in May	점·날·기간 — next week 앞에는 없음, for·by·until·in	12	12	2124
+g16	2	grammar	③ 과거·진행·미래·완료	과거 ① was와 were: 어제는 ~였어요	am·is → was, are → were — wasn't, Were you ~?, ~ ago	10	11	1980
+g16b	2	grammar	③ 과거·진행·미래·완료	과거 ② 규칙 동사: worked, played, studied	-ed 붙이는 법과 세 가지 소리 [트]·[드]·[이드]	12	11	1799
+g16c	2	grammar	③ 과거·진행·미래·완료	과거 ③ 불규칙 동사: went, had, saw	자주 쓰는 동사일수록 불규칙 — 먼저 외울 15개	15	12	1790
+g16d	2	grammar	③ 과거·진행·미래·완료	과거 ④ didn't와 Did you ~?	did + 동사원형 — 주어를 묻는 Who called you?	8	12	1834
+g1	2	grammar	③ 과거·진행·미래·완료	진행 ① 지금 하고 있어요: I'm eating.	am/is/are + -ing — 만드는 법, 부정과 질문	10	11	1859
+g1b	2	grammar	③ 과거·진행·미래·완료	진행 ② 평소에 vs 지금: I work vs I'm working	습관과 지금 이 순간, 잠깐 동안의 일, 진행형으로 쓰지 않는 상태 동사	10	11	1983
+g1c	2	grammar	③ 과거·진행·미래·완료	진행 ③ 그때 하고 있었어요: I was cooking.	was/were + -ing — 배경과 사건(when), 동시에(while)	8	10	2009
+g17	2	grammar	③ 과거·진행·미래·완료	미래 ① will: 할게요, ~일 거예요	말하는 순간의 결정·약속·예측 — I'll, won't, Will you ~?	11	12	1973
+g17b	2	grammar	③ 과거·진행·미래·완료	미래 ② be going to와 예정된 진행형	이미 정한 계획·눈앞의 증거 — I'm meeting Sarah at six.	10	11	2151
+g18	2	grammar	③ 과거·진행·미래·완료	할 수 있어요: can과 can't	능력, 허락(해도 돼요?), 부탁(해 줄래요?) — can + 동사원형	11	11	1897
+g1d	2	grammar	③ 과거·진행·미래·완료	현재완료 ① have + 과거분사: 해 본 적 있어요	Have you ever been to ~? · I've never ~ — 과거분사 만들기	12	11	2345
+g1e	2	grammar	③ 과거·진행·미래·완료	현재완료 ② 계속: I've lived here for ten years.	과거에 시작해 지금까지 — for + 기간, since + 시작점, How long have you ~?	8	11	2161
+g1f	2	grammar	③ 과거·진행·미래·완료	현재완료 ③ 막 끝났어요: just, already, yet	결과가 지금 남아 있는 일 — I've lost my key. · 과거형과 고르기	9	12	2179
+g16e	2	grammar	④ 정리와 심화	정리 ① 불규칙 동사 세 모양: go–went–gone	원형·과거·과거분사를 유형별로 — 모두 같은 것, 둘이 같은 것, 모두 다른 것	15	11	2257
+g17c	2	grammar	④ 정리와 심화	정리 ② when·if 뒤에는 현재형	When I get home, I'll call you. · 시간표의 현재형 · 미래 표현 고르기	10	11	2147
+g12c	2	grammar	④ 정리와 심화	정리 ③ 질문 더하기: Don't you ~? 와 ~, isn't it?	부정 의문문에 대답하기, 부가 의문문 만들기 (aren't I?, shall we?)	8	12	2084
+s5b	2	script	④ 정리와 심화	정리 ④ 억양 더하기: 고르는 질문, 부가 의문, 강조	tea↗ or coffee↘? · isn't it?↘와 ↗ · 강세 하나로 바뀌는 숨은 뜻	0	8	2030
+g10c	2	grammar	④ 정리와 심화	정리 ⑤ 내 것·나 자신: mine, yours / myself	"~의 것"을 한 단어로(소유대명사), 주어 자신을 가리키는 말(재귀대명사)	12	11	2039
+g14c	2	grammar	④ 정리와 심화	정리 ⑥ 비교 더하기: as tall as, the more ~ the better	~만큼(as ~ as), 조금 더, 점점 더, ~할수록 더, 형용사 여러 개의 순서	8	11	2049
+g4c	2	grammar	④ 정리와 심화	정리 ⑦ 방향의 전치사와 전치사가 필요 없는 동사	to·into·through·across, go home, arrive at/in — discuss·marry에는 전치사 없음	12	12	2175
+v10	2	vocab	⑤ 어휘	가족·사람·외모	family · 외모와 성격 묘사 · 관계 표현	18	0	2390
+v11	2	vocab	⑤ 어휘	음식과 요리	맛 표현 · 조리법 동사 · 식사와 식습관	18	0	3077
+v12	2	vocab	⑤ 어휘	집과 일상 루틴	집 구조 · 가구 · 집안일 · 하루 일과 동사구	17	0	2383
+v13	2	vocab	⑤ 어휘	도시·교통·길 찾기	장소 · 교통수단 · 길 묻기와 안내	17	0	2071
+v14	2	vocab	⑤ 어휘	몸과 건강	신체 부위 · 증상 말하기 · have a + 증상	17	0	2878
+v15	2	vocab	⑤ 어휘	날씨·계절·시간 표현	It's sunny · 계절과 달 · 시간 부사	16	0	2844
+v16	2	vocab	⑤ 어휘	직업과 일	What do you do? · 직업명 · 직장 생활 어휘	17	0	3302
+v17	2	vocab	⑤ 어휘	쇼핑과 옷	옷 어휘 · wear / put on / try on · 사이즈와 가격	17	0	3018
+v18	2	vocab	⑤ 어휘	여가와 취미	play / do / go + 활동 · 좋아하는 것 말하기	15	0	3128
+v19	2	vocab	⑤ 어휘	학교와 공부	study / learn / teach · 학교 제도 · 시험 표현	16	0	2581
+c1	2	confuse	⑤ 어휘	헷갈리는 동사 ① 말하다 넷, 하다 둘	say·tell·speak·talk / make·do — 뒤에 무엇이 오는지로 구별	13	11	2150
+c1b	2	confuse	⑤ 어휘	헷갈리는 동사 ② 보다·듣다, 오다·가다	see·look·watch, hear·listen / come·go, bring·take — 저절로냐 일부러냐, 누구 쪽이냐	11	12	1982
+c1c	2	confuse	⑤ 어휘	헷갈리는 동사 ③ 빌리다·입다·만나다	borrow·lend·rent / wear·put on / meet·see·hang out	11	11	2123
+p1	2	phrase	⑥ 실생활 회화	만남·스몰토크·맞장구	교과서 밖의 실제 인사	0	16	2164
+p2	2	phrase	⑥ 실생활 회화	식당·카페·쇼핑	주문은 I want가 아니라	0	17	3501
+p10	2	phrase	⑥ 실생활 회화	자기소개	이름·출신·일·관심사 — 첫 만남의 흐름	0	12	2804
+p11	2	phrase	⑥ 실생활 회화	전화와 약속 잡기	전화 받기·걸기 · 약속 제안·수락·거절 · 늦을 때	0	12	3182
+p12	2	phrase	⑥ 실생활 회화	여행: 공항·호텔·교통	체크인 · 입국 심사 · 숙소 · 문제 해결	0	12	3372
+p13	2	phrase	⑥ 실생활 회화	병원과 약국	증상 설명 · 진료 예약 · 약 사기 · 응급	0	12	3234
+r1	2	read	⑦ 읽기·듣기	읽기: A New Job	새 직장 이야기 · 시제의 흐름	0	10	1711
+r10	2	read	⑦ 읽기·듣기	읽기: My Daily Routine	하루 일과 · 현재형과 빈도 부사	7	13	1304
+r11	2	read	⑦ 읽기·듣기	대화: At the Café	카페 주문 대화 · 공손한 요청과 맞춤 주문	8	14	1166
+r12	2	read	⑦ 읽기·듣기	읽기: An Email to a Friend	친구에게 보내는 이메일 · 근황 전하기 · 과거와 현재완료	8	15	1758
+r13	2	read	⑦ 읽기·듣기	읽기: Seoul and London	두 도시 비교 · 비교급과 최상급	8	13	1789
+r14	2	read	⑦ 읽기·듣기	대화: Lost in the City	길 묻기 대화 · 방향 안내와 확인	7	14	1261
+f1	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 1 · 필수 동사 (1)	자주 쓰는 B1 동사 50개 · 뒤에 오는 형태와 연어	25	0	2350
+f1b	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 1 · 필수 동사 (2)	자주 쓰는 B1 동사 50개 · 뒤에 오는 형태와 연어	25	0	1643
+f2	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 2 · 필수 명사 (1)	자주 쓰는 B1 명사 50개 · 불가산/가산, 연어	25	0	2109
+f2b	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 2 · 필수 명사 (2)	자주 쓰는 B1 명사 50개 · 불가산/가산, 연어	25	0	1598
+f3	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 3 · 필수 형용사 (1)	사람·사물을 묘사하는 B1 형용사 50개	25	0	2171
+f3b	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 3 · 필수 형용사 (2)	사람·사물을 묘사하는 B1 형용사 50개	25	0	1621
+f4	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 4 · 필수 부사와 연결어 (1)	정도·빈도·시간·화자 태도를 나타내는 부사 50개	25	0	1879
+f4b	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 4 · 필수 부사와 연결어 (2)	정도·빈도·시간·화자 태도를 나타내는 부사 50개	25	0	1636
+f5	2	idiom	Ⓦ 빈도 어휘	빈도 어휘 5 · 구동사 ① 일상 동작·관계 (1)	필수 구동사 50개 · 분리 가능 여부 표시 (sep. = 목적어가 사이에 들어감)	25	0	2034
+f5b	2	idiom	Ⓦ 빈도 어휘	빈도 어휘 5 · 구동사 ① 일상 동작·관계 (2)	필수 구동사 50개 · 분리 가능 여부 표시 (sep. = 목적어가 사이에 들어감)	25	0	1556
+f6	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 6 · 직업·일터 (1)	직업과 직장 어휘 50개 · work/job/career 구별	25	0	2053
+f6b	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 6 · 직업·일터 (2)	직업과 직장 어휘 50개 · work/job/career 구별	25	0	1623
+f7	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 7 · 감정·성격 형용사 (1)	감정 상태와 성격 묘사 50개 · 헷갈리는 짝 정리	25	0	1930
+f7b	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 7 · 감정·성격 형용사 (2)	감정 상태와 성격 묘사 50개 · 헷갈리는 짝 정리	25	0	1571
+f8	2	idiom	Ⓦ 빈도 어휘	빈도 어휘 8 · 구동사 ② 사건·변화 (1)	필수 구동사 50개 · sep.는 분리형, 나머지는 분리 불가 또는 자동사	25	0	2051
+f8b	2	idiom	Ⓦ 빈도 어휘	빈도 어휘 8 · 구동사 ② 사건·변화 (2)	필수 구동사 50개 · sep.는 분리형, 나머지는 분리 불가 또는 자동사	25	0	1534
+f9	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 9 · 교육과 학교 (1)	학교·시험·학문 어휘 50개 · 영국/미국 차이	25	0	1994
+f9b	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 9 · 교육과 학교 (2)	학교·시험·학문 어휘 50개 · 영국/미국 차이	25	0	1674
+f10	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 10 · 동작·신체 동사 (1)	몸을 쓰는 동작 동사 50개 · 연어와 불규칙형	25	0	1890
+f10b	2	vocab	Ⓦ 빈도 어휘	빈도 어휘 10 · 동작·신체 동사 (2)	몸을 쓰는 동작 동사 50개 · 연어와 불규칙형	25	0	1539
+g5	3	grammar	① 시제·조동사·수동태	조동사 ① 추측: must·may·might·can't	"틀림없이 ~일 거야"부터 "~일 리 없어"까지 — 확신의 눈금	8	11	2196
+g5b	3	grammar	① 시제·조동사·수동태	조동사 ② 의무와 금지: have to·must, don't have to·mustn't	"해야 한다"와 "안 해도 된다", 그리고 "하면 안 된다"	11	11	2086
+g5c	3	grammar	① 시제·조동사·수동태	조동사 ③ 충고와 기대: should·had better·be supposed to	"~하는 게 좋겠어", "~하는 게 좋을 거야(안 그러면 곤란해)", "~하기로 되어 있어"	10	11	2353
+g5d	3	grammar	① 시제·조동사·수동태	조동사 ④ 공손한 부탁과 허락: Could you, Would you mind, May I	같은 부탁도 조동사 하나로 공손함이 달라져요	10	11	2171
+g20	3	grammar	① 시제·조동사·수동태	과거완료: had + 과거분사로 "그보다 먼저"	과거의 어느 때보다 앞선 일 · already, by the time, never ~ before	10	12	3153
+g20b	3	grammar	① 시제·조동사·수동태	이야기 엮기: 배경·사건·회상의 세 시제	과거진행은 배경, 과거형은 사건, 과거완료는 회상 · 이야기의 흐름을 이끄는 연결어	12	13	3041
+g5f	3	grammar	① 시제·조동사·수동태	예전엔 그랬어요: used to · would · be used to	"예전엔 ~했었다"와 "~에 익숙하다"는 모양이 비슷해도 전혀 달라요	10	11	2068
+g21	3	grammar	① 시제·조동사·수동태	현재완료 실전: 현재완료로 묻고, 과거형으로 이어 가기	Have you ever ~? 다음엔 과거형 · This is the first time · It's been ~ since · still	10	13	3297
+g21b	3	grammar	① 시제·조동사·수동태	현재완료진행: I've been waiting for an hour.	지금까지 계속해 온 일과 그 흔적 · 과거로 옮기면 had been -ing	10	13	3013
+g5e	3	grammar	① 시제·조동사·수동태	조동사 ⑤ 과거에 대한 추측과 후회: must have, should have	조동사 + have + 과거분사로 "~했음에 틀림없다", "~했어야 했는데"	8	11	2249
+g22	3	grammar	① 시제·조동사·수동태	수동태 ① be + 과거분사: "~되다, ~당하다"	주어가 동작을 받는 문장 · 쓰는 이유 · by는 꼭 필요할 때만	10	13	2915
+g22b	3	grammar	① 시제·조동사·수동태	수동태 ② 여러 시제와 조동사, 그리고 get 수동태	has been canceled · is being repaired · will be announced · I was given · got lost	11	14	3052
+g22c	3	grammar	① 시제·조동사·수동태	수동태 ③ -ed와 -ing: bored와 boring	느끼는 사람은 -ed, 느끼게 하는 것은 -ing · be known for, be made of 같은 굳어진 표현	12	14	2688
+g23	3	grammar	① 시제·조동사·수동태	사역동사 ① 사람에게 시키기: make·let·have·get + 사람 + 동사	억지로 · 허락 · 맡김 · 설득 — "~하게 하다"의 네 가지	10	13	2763
+g23b	3	grammar	① 시제·조동사·수동태	사역동사 ② 맡겨서 하기: have/get + 물건 + 과거분사	"머리 잘랐어"는 I got my hair cut. · 수리·검사 맡기기 · 도둑맞기	10	12	2584
+g23c	3	grammar	① 시제·조동사·수동태	지각동사: I saw him cross / crossing the street.	보고 듣고 느낀 것 말하기 · 동사원형은 동작 전체, -ing는 진행 중인 장면	12	12	2581
+g6	3	grammar	② 문장 구조	가정법 ① 지금의 상상: If I had time, I would help.	현실의 조건(if + 현재형)과 상상의 조건(if + 과거형) · If I were you	10	12	3068
+g6b	3	grammar	② 문장 구조	가정법 ② 지난 일의 상상: If I had known, I would have told you.	if + had + 과거분사, would have + 과거분사 · 과거 조건과 지금의 결과 · without	11	11	3120
+g6c	3	grammar	② 문장 구조	가정법 ③ 바람과 아쉬움: I wish, If only, as if	I wish + 과거형(지금) · + had 과거분사(지난 일) · + would(남에게 바라는 것) · It's time + 과거형	10	14	2985
+g7	3	grammar	② 문장 구조	동명사: -ing로 "~하는 것" — I enjoy cooking.	동사에 -ing를 붙여 명사처럼 쓰기 · -ing만 오는 동사 8개	12	13	2117
+g7b	3	grammar	② 문장 구조	to부정사: to + 동사원형으로 "~할 것, ~하려고"	to만 오는 동사 · 목적의 to · 형용사 + to · 둘 다 오는 동사	12	13	2314
+g7c	3	grammar	② 문장 구조	-ing냐 to냐로 뜻이 바뀌는 동사: remember, forget, stop, try	"한 일"은 -ing, "할 일"은 to	9	12	1911
+g7d	3	grammar	② 문장 구조	동사 + 사람 + to: I want you to come.	"네가 ~하기를 원해", "~하라고 부탁하다·말하다"	10	11	2045
+g24	3	grammar	② 문장 구조	명사절 ① that절과 what절: "~라는 것", "~하는 것"	I think that ~ · It's clear that ~ · the fact that ~ · What I need is ~	10	12	2798
+g24b	3	grammar	② 문장 구조	명사절 ② 간접 의문문: Do you know where he lives?	의문사·if·whether로 질문을 문장 속에 넣기 · 어순은 평서문 · 의문사 + to · 공손하게 묻기	11	12	3161
+g25	3	grammar	② 문장 구조	남의 말 전하기 ① said와 told, 시제 한 칸 뒤로	직접 화법과 간접 화법 · am → was, will → would · 시간·장소 말 바꾸기	8	11	2905
+g25b	3	grammar	② 문장 구조	남의 말 전하기 ② 질문·부탁·제안 전하기	asked if · told me to · told me not to · suggested that I go · 여러 전달 동사	11	13	3068
+g26	3	grammar	② 문장 구조	부사절 ① 이유와 목적: because, so, so that — 그리고 because of	이유·결과·목적 말하기 · 뒤에 문장이 오면 접속사, 명사가 오면 전치사	10	12	2981
+g26b	3	grammar	② 문장 구조	부사절 ② 양보와 대조: although, even though, despite, while	"~이지만", "~에도 불구하고", "~인 반면" · while과 during	11	12	2751
+g26c	3	grammar	② 문장 구조	부사절 ③ 조건과 때: unless, as long as, in case, once	"~하지 않으면", "~하기만 하면", "~할 경우에 대비해" · 미래라도 현재형	10	13	2984
+g27	3	grammar	② 문장 구조	한정사 ① 없음과 any: no·none·not any, 그리고 "아무 ~나"	"하나도 없다" 세 가지 · 긍정문의 any · quite a few · 격식의 수량 표현	11	15	2811
+g27b	3	grammar	② 문장 구조	한정사 ② 각각·모두·둘 다: each, every, all, both, either, neither	둘이냐 셋 이상이냐 · 하나씩이냐 전체냐 · Me too와 Me neither	11	13	2634
+c1d	3	confuse	③ 어휘와 구별	헷갈리는 동사 ④ 배우다·알다·바라다	study·learn / know·find out·realize / hope·wish·expect·look forward to	10	12	2318
+v1	3	vocab	③ 어휘와 구별	구동사 ①: 일상에서 가장 많이 쓰는 것	쉬운 단어, 어려운 뜻	30	0	2125
+v30	3	vocab	③ 어휘와 구별	감정과 성격	감정의 강도 · 성격 형용사 · 감정 동사의 전치사	18	0	2246
+v31	3	vocab	③ 어휘와 구별	사회·미디어·인터넷	뉴스 어휘 · 소셜 미디어 · 디지털 생활	18	0	2641
+v32	3	vocab	③ 어휘와 구별	자연과 환경	지형 · 자연 현상 · 환경 문제 · 동물	17	0	3065
+v33	3	vocab	③ 어휘와 구별	여행과 문화	travel / trip / journey · 관광 어휘 · 문화 차이 표현	17	0	3435
+v34	3	vocab	③ 어휘와 구별	구동사 ②: get · take · come · put · go	다섯 동사로 만드는 구동사 50	18	0	1590
+v35	3	vocab	③ 어휘와 구별	연결어와 담화 표지	however · moreover · on the other hand · anyway · I mean	17	0	3485
+v36	3	vocab	③ 어휘와 구별	생활 서비스: 은행·우체국·수리·관공서	account · package · repair · paperwork	18	0	3238
+c4	3	confuse	③ 어휘와 구별	헷갈리는 유의어 ① 일·돈·문제	job·work·career / price·cost·fee·fare·charge / problem·issue·trouble·matter	12	13	2673
+c4b	3	confuse	③ 어휘와 구별	헷갈리는 유의어 ② 손님·집, 그리고 "~해 보이다"	customer·client·guest·patient·passenger / house·home / look·seem·appear	12	14	2476
+c4c	3	confuse	③ 어휘와 구별	헷갈리는 유의어 ③ 시작·끝·크기	start·begin / finish·end / big·large·huge / small·little·tiny	14	14	2562
+c2	3	confuse	③ 어휘와 구별	한국인의 단골 오류 ① 한국어를 그대로 옮긴 문장	I'm boring · How do you think? · I very like it — 배운 문법으로 고치기	11	14	2813
+c2b	3	confuse	③ 어휘와 구별	한국인의 단골 오류 ② 콩글리시와 뜻이 다른 단어	핸드폰·노트북·파이팅 · promise, condition, teach — 영어처럼 보여도 다른 말	14	14	2702
+p20	3	phrase	④ 실생활 회화	의견 말하기와 토론	의견 · 동의 · 반대 · 근거 · 끼어들기	0	13	3505
+p21	3	phrase	④ 실생활 회화	집 구하기와 생활	광고 읽기 · 문의 · 집 보기 · 계약 · 이웃	0	12	2431
+p22	3	phrase	④ 실생활 회화	축하·위로·감사·사과	마음을 전하는 정형 표현과 대답	0	14	3527
+p23	3	phrase	④ 실생활 회화	불만 제기와 환불	문제 설명 · 요구 · 단계 높이기 · 응대 표현	0	13	3104
+p24	3	phrase	④ 실생활 회화	대화 이어 가기	열린 질문 · 후속 질문 · 이야기 반응 · 화제 전환 · 대화 끝내기	0	13	3272
+r20	3	read	⑤ 읽기·듣기	읽기: The London Underground	설명문 · 수동태와 역사 서술	8	13	1308
+r21	3	read	⑤ 읽기·듣기	읽기: Thanksgiving in America	문화 설명문 · 전통과 현재형	8	12	1201
+r22	3	read	⑤ 읽기·듣기	블로그: Surviving Finals Week	구어체 블로그 · 학생 생활 어휘 · 조언 표현	8	12	1578
+r23	3	read	⑤ 읽기·듣기	독자 투고: Save Our Library	설득하는 글 · 문제 제기와 요구 · 격식체	8	14	1725
+r24	3	read	⑤ 읽기·듣기	읽기: Is British Food Really That Bad?	통념 반박 설명문 · 양보와 대조 표현	8	12	1687
+r25	3	read	⑤ 읽기·듣기	읽기: My First Year in Toronto	경험담 · 시제의 흐름 · 감정 변화	8	14	1489
+f11	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 11 · B2 핵심 동사 (1)	글과 뉴스에서 자주 만나는 동사 50개 · 전치사 짝 중심	25	0	2092
+f11b	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 11 · B2 핵심 동사 (2)	글과 뉴스에서 자주 만나는 동사 50개 · 전치사 짝 중심	25	0	1605
+f12	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 12 · B2 핵심 명사 (1)	사회·논의에서 자주 쓰는 추상 명사 50개 · 형용사 연어	25	0	2038
+f12b	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 12 · B2 핵심 명사 (2)	사회·논의에서 자주 쓰는 추상 명사 50개 · 형용사 연어	25	0	1568
+f13	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 13 · B2 핵심 형용사 (1)	평가·정도를 나타내는 형용사 50개 · 강도 차이	25	0	2102
+f13b	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 13 · B2 핵심 형용사 (2)	평가·정도를 나타내는 형용사 50개 · 강도 차이	25	0	1553
+f14	3	idiom	Ⓦ 빈도 어휘	빈도 어휘 14 · 구동사 ③ 일·논의·문제 해결 (1)	필수 구동사 50개 · 목적어 위치와 격식 차이	25	0	1952
+f14b	3	idiom	Ⓦ 빈도 어휘	빈도 어휘 14 · 구동사 ③ 일·논의·문제 해결 (2)	필수 구동사 50개 · 목적어 위치와 격식 차이	25	0	1593
+f15	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 15 · 경제와 비즈니스 (1)	돈·회사·시장 어휘 50개 · 영국/미국 차이	25	0	2073
+f15b	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 15 · 경제와 비즈니스 (2)	돈·회사·시장 어휘 50개 · 영국/미국 차이	25	0	1544
+f16	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 16 · 미디어와 기술 (1)	기기·인터넷·언론 어휘 50개 · 동사 연어	25	0	2145
+f16b	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 16 · 미디어와 기술 (2)	기기·인터넷·언론 어휘 50개 · 동사 연어	25	0	1554
+f17	3	idiom	Ⓦ 빈도 어휘	빈도 어휘 17 · 구동사 ④ 생각·의사소통·생활 (1)	구어와 신문에서 자주 쓰는 구동사 50개	25	0	1819
+f17b	3	idiom	Ⓦ 빈도 어휘	빈도 어휘 17 · 구동사 ④ 생각·의사소통·생활 (2)	구어와 신문에서 자주 쓰는 구동사 50개	25	0	1562
+f18	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 18 · 마음의 동사 (1)	느끼고 판단하고 인식하는 동사 50개	25	0	1997
+f18b	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 18 · 마음의 동사 (2)	느끼고 판단하고 인식하는 동사 50개	25	0	1563
+f19	3	idiom	Ⓦ 빈도 어휘	빈도 어휘 19 · 관용구 (일상 회화) (1)	원어민이 실제로 쓰는 관용 표현 50개 · 뜻과 쓰임	25	0	2214
+f19b	3	idiom	Ⓦ 빈도 어휘	빈도 어휘 19 · 관용구 (일상 회화) (2)	원어민이 실제로 쓰는 관용 표현 50개 · 뜻과 쓰임	25	0	1626
+f20	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 20 · 사회·환경·건강 (1)	뉴스에 자주 나오는 사회 문제·환경·보건 어휘 50개	25	0	2083
+f20b	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 20 · 사회·환경·건강 (2)	뉴스에 자주 나오는 사회 문제·환경·보건 어휘 50개	25	0	1592
+f21	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 21 · 연결어와 담화 표지 (1)	글의 흐름을 만드는 표현 50개 · 대조·원인·양보	25	0	2114
+f21b	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 21 · 연결어와 담화 표지 (2)	글의 흐름을 만드는 표현 50개 · 대조·원인·양보	25	0	1581
+f22	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 22 · 여행과 장소 (1)	공항·숙박·풍경 어휘 50개 · 영국/미국 차이	25	0	2057
+f22b	3	vocab	Ⓦ 빈도 어휘	빈도 어휘 22 · 여행과 장소 (2)	공항·숙박·풍경 어휘 50개 · 영국/미국 차이	25	0	1571
+r101	3	read	⑨ 읽기 확장	읽기: Later Start Times for Fairview High	중급 본문 · 신문 기사(미국)	14	18	1351
+r102	3	read	⑨ 읽기 확장	읽기: The Thanksgiving Pie	중급 본문 · 단편 이야기(미국)	14	18	1204
+r103	3	read	⑨ 읽기 확장	읽기: Remember, Remember the Fifth of November	중급 본문 · 이메일(영국 영어)	15	19	1248
+g8	4	grammar	① 고급 문법: 관계사와 분사구문	관계사 ① who·which·that: 명사를 뒤에서 꾸미는 문장	주어 자리와 목적어 자리 · 목적어 자리는 생략 · 관계절 안에 대명사를 또 쓰지 않기	8	12	3000
+g8b	4	grammar	① 고급 문법: 관계사와 분사구문	관계사 ② whose와 where·when·why: "~의", "~하는 곳·때·이유"	소유의 whose · 관계부사 where, when, why · where를 쓸까 which를 쓸까 · the way	9	12	3195
+g8c	4	grammar	① 고급 문법: 관계사와 분사구문	관계사 ③ 쉼표가 있는 관계절: 덧붙이는 정보와 ", which"	제한적 용법과 계속적 용법 · 앞 문장 전체를 받는 which · that을 쓰는 자리와 못 쓰는 자리	8	11	3056
+g41	4	grammar	① 고급 문법: 관계사와 분사구문	관계사 ④ 격식 있는 관계절: to whom, in which, all of whom	전치사를 관계사 앞으로 · 수량 + of whom/which · 관계사처럼 쓰는 as와 than	10	12	3121
+g41b	4	grammar	① 고급 문법: 관계사와 분사구문	관계사 ⑤ whoever·whatever: "누구든, 무엇이든, 무슨 일이 있어도"	복합 관계사의 두 쓰임 · 명사 자리와 양보 · no matter wh- · however + 형용사	8	11	2769
+g41c	4	grammar	① 고급 문법: 관계사와 분사구문	관계절 줄이기: 분사로 명사 꾸미기 — the man standing there, a letter written in 1900	관계사 + be를 빼면 남는 것 · -ing는 하는 쪽, 과거분사는 당하는 쪽 · 형용사·전치사구	9	12	3044
+g40	4	grammar	① 고급 문법: 관계사와 분사구문	분사구문 ①: Walking down the street, I ran into an old friend.	부사절을 분사로 줄이기 · 때·이유·동시 동작 · 결과의 ", -ing" · not의 위치 · 현수 분사	8	12	3079
+g40b	4	grammar	① 고급 문법: 관계사와 분사구문	분사구문 ②: Having finished, Written in 1813, When asked	먼저 일어난 일 having + 과거분사 · 당하는 쪽은 과거분사 · 형용사로 시작 · 접속사를 남긴 분사구문	9	12	2935
+g40c	4	grammar	① 고급 문법: 관계사와 분사구문	분사구문 ③: Weather permitting, with his eyes closed, judging from	주어가 다를 때 — 독립 분사구문 · with + 목적어 + 분사 · 굳어진 관용 분사	9	13	3032
+g42	4	grammar	① 고급 문법: 동사 패턴·시제·부사	동사 패턴 ① 목적어 + 보어: keep the door open, find it hard to	목적어 뒤의 형용사·명사 · find + 목적어 + 형용사의 뉘앙스 · 가목적어 it	10	12	2933
+g42b	4	grammar	① 고급 문법: 동사 패턴·시제·부사	동사 패턴 ② 정해진 짝: explain it to me, blame A for B, prevent A from	이중 목적어가 되는 동사와 안 되는 동사 · 동사 + 목적어 + 전치사 · 막는 동사 + from -ing	11	13	3390
+g42c	4	grammar	① 고급 문법: 동사 패턴·시제·부사	동사 패턴 ③ 요구·제안의 that절: I suggest that he take a break.	insist·demand·recommend + that + 동사원형 · It is essential that ~ be · to부정사와 -ing로 바꿔 말하기	10	13	3179
+g43	4	grammar	① 고급 문법: 동사 패턴·시제·부사	무생물 주어: What brings you here? The road takes you to the station.	원인을 주어로 · 이동과 계기의 bring·take·lead · 정보와 가능의 show·enable·let	10	14	3063
+g43b	4	grammar	① 고급 문법: 동사 패턴·시제·부사	명사 중심 표현: He's an early riser. Let's take a break.	사람을 명사로 말하기 · 가벼운 동사 + 명사 · 형용사로 정도와 느낌 더하기	11	13	2736
+g44	4	grammar	① 고급 문법: 동사 패턴·시제·부사	시제 심화 ① 미래진행과 미래완료: I'll be flying, I'll have finished	미래의 그때 하고 있을 일 · 예정과 공손한 확인 · 그때까지 끝나 있을 일 · by와 by the time	9	13	3090
+g44b	4	grammar	① 고급 문법: 동사 패턴·시제·부사	시제 심화 ② 과거에서 본 미래와 이야기의 현재형	was going to · was about to · would · 농담·줄거리·중계의 현재형 · 헤드라인의 시제	9	13	2804
+g44c	4	grammar	① 고급 문법: 동사 패턴·시제·부사	시제 심화 ③ 거리를 두는 과거형, 감정을 싣는 진행형	I wanted to ask · I was wondering if · Did you want ~? · always + 진행형 · He's being rude	8	12	2915
+g45	4	grammar	① 고급 문법: 동사 패턴·시제·부사	부사 ① 자리가 뜻을 바꾸는 부사: only, even, also, either	부사의 세 자리 · 동사와 목적어 사이는 비워 두기 · only와 even의 초점 · also, too, as well, either	8	13	2783
+g45b	4	grammar	① 고급 문법: 동사 패턴·시제·부사	부사 ② 문장 부사: Frankly, Apparently, Hopefully	말하는 사람의 태도를 한 단어로 · 정보의 출처와 확신 · 감정과 평가 · 말하는 방식	12	13	2836
+g45c	4	grammar	① 고급 문법: 동사 패턴·시제·부사	부사 ③ 정도와 때의 부사: absolutely freezing, pretty good, no longer	very와 absolutely · 극단 형용사 · pretty, fairly, quite, rather의 세기 · still, anymore, no longer	11	14	2986
+v2	4	vocab	② 어휘와 관용	콜로케이션: 단어의 짝	문법은 맞는데 어색한 영어를 고치기	24	0	2220
+c3	4	confuse	② 어휘와 관용	헷갈리는 단어 ① 동사 짝: affect와 effect, rise와 raise, lie와 lay	품사가 다른 짝 · 목적어가 필요 없는 동사와 필요한 동사 · 원어민도 틀리는 lie와 lay	10	13	2952
+c3b	4	confuse	② 어휘와 관용	헷갈리는 단어 ② 꼬리가 다른 형용사: economic과 economical, sensible과 sensitive	-ic과 -ical · -ible, -ive, -ate, -able · fun과 funny, alone과 lonely, embarrassed와 ashamed	13	13	3116
+c3c	4	confuse	② 어휘와 관용	헷갈리는 단어 ③ 부사와 연결어: hard와 hardly, beside와 besides, so와 such	-ly가 붙으면 뜻이 바뀌는 부사 · 한 글자 차이 · so와 such, if와 whether · 원어민도 틀리는 철자	12	13	3026
+i1	4	idiom	② 어휘와 관용	이디엄: 실제로 쓰이는 것만	옛날 교재의 관용구 말고	24	0	1736
+v40	4	vocab	② 어휘와 관용	경제와 정치	뉴스를 읽는 핵심 어휘와 연어	18	0	3129
+v41	4	vocab	② 어휘와 관용	과학과 기술	연구 어휘 · IT와 인공지능 · 학술 동사	17	0	3527
+v42	4	vocab	② 어휘와 관용	예술과 문화	문학·영화·음악·미술 어휘와 감상 표현	17	0	3180
+v43	4	vocab	② 어휘와 관용	단어 형성: 접두사·접미사·어근	하나를 알면 열을 아는 영어 어휘의 구조	17	0	3911
+i2	4	idiom	② 어휘와 관용	이디엄 ②: 감정·관계·돈·시간	원어민 대화에서 자주 들리는 이디엄 30	19	0	3159
+v44	4	vocab	② 어휘와 관용	비즈니스 어휘	회사 조직 · 채용과 인사 · 업무 동사 · 재무와 계약	18	0	3528
+p3	4	phrase	③ 직장과 격식	공손함·완곡 표현과 직장 영어	직설을 누그러뜨리는 기술	0	15	2572
+p30	4	phrase	③ 직장과 격식	회의와 협상	회의 진행 · 의견 제시 · 협상의 단계 · 합의 정리	0	13	3604
+p31	4	phrase	③ 직장과 격식	비즈니스 이메일	제목 · 시작과 끝 · 요청·확인·사과·재촉 · 격식의 단계	0	13	3585
+p32	4	phrase	③ 직장과 격식	프레젠테이션	도입 · 구조 안내 · 전환 · 자료 설명 · 마무리 · 질의응답	0	13	3768
+p33	4	phrase	③ 직장과 격식	업무 전화와 고객 응대	전화 받기·연결 · 메시지 · 고객 응대 정형구 · 화상 회의	0	14	3925
+r2	4	read	④ 읽기·듣기	읽기: The Myth of Multitasking	중상급 본문 · 설명문	0	10	1624
+r30	4	read	④ 읽기·듣기	읽기: Puns and Jokes	영어 말장난 · 동음이의어와 다의어로 웃기기	8	10	1399
+r31	4	read	④ 읽기·듣기	인터뷰: Cooking Between Two Cultures	잡지 인터뷰 · 경험과 의견 · 현재완료와 과거 대비 (연습용 가상 인터뷰)	8	12	1310
+r32	4	read	④ 읽기·듣기	칼럼: Why Learn a Language When Machines Can Translate?	논설 칼럼 · 반론 수용과 재반박 · 연결어 (연습용 창작 글)	8	11	1437
+r33	4	read	④ 읽기·듣기	문학: O. Henry, "The Gift of the Magi" (1905)	오 헨리 단편 발췌 · 반전과 아이러니	8	11	1084
+r34	4	read	④ 읽기·듣기	읽기: A Short History of English Literature	문학사 설명문 · 연대와 평가 표현	8	13	1281
+r35	4	read	④ 읽기·듣기	보도문: City Launches Bike-Sharing Program	뉴스 기사 문체 · 역피라미드 · 인용과 수치 (연습용 가상 기사)	8	12	1553
+f23	4	vocab	Ⓦ 빈도 어휘	빈도 어휘 23 · 학술 동사 ① (앞)	advocate ~ formulate · 주장·배분·구별·시행의 동사	25	0	2307
+f23b	4	vocab	Ⓦ 빈도 어휘	빈도 어휘 23 · 학술 동사 ① (뒤)	generate ~ undergo · 만들고 시행하고 유지하는 동사	25	0	1679
+f24	4	vocab	Ⓦ 빈도 어휘	빈도 어휘 24 · 학술 명사 ① (앞)	aspect ~ notion · 개념·구조·합의의 명사	25	0	1997
+f24b	4	vocab	Ⓦ 빈도 어휘	빈도 어휘 24 · 학술 명사 ① (뒤)	paradigm ~ prerequisite · 방법·범위·변화의 명사	25	0	1632
+f25	4	vocab	Ⓦ 빈도 어휘	빈도 어휘 25 · 학술 형용사 ① (앞)	adjacent ~ inclusive · 논리·분량·성격을 평가하는 말	25	0	1930
+f25b	4	vocab	Ⓦ 빈도 어휘	빈도 어휘 25 · 학술 형용사 ① (뒤)	innate ~ ultimate · 중요도·확실성·정도를 말하는 말	25	0	1446
+f26	4	idiom	Ⓦ 빈도 어휘	빈도 어휘 26 · 구동사 ⑤ 뉴스·업무 (앞)	act on ~ eke out · 기사에서 만나는 구동사	25	0	1913
+f26b	4	idiom	Ⓦ 빈도 어휘	빈도 어휘 26 · 구동사 ⑤ 뉴스·업무 (뒤)	farm out ~ slip through · 업무와 정책의 구동사	25	0	1424
+f27	4	vocab	Ⓦ 빈도 어휘	빈도 어휘 27 · 평가 형용사 (앞)	acute ~ hazardous · 상황과 대상을 평가하는 C1 형용사	25	0	1866
+f27b	4	vocab	Ⓦ 빈도 어휘	빈도 어휘 27 · 평가 형용사 (뒤)	imperative ~ underlying · 판단·가치·태도의 C1 형용사	25	0	1756
+f28	4	vocab	Ⓦ 빈도 어휘	빈도 어휘 28 · 논증과 주장의 동사 (앞)	allege ~ expound, hinge · 주장·비난·뒷받침의 동사	25	0	1620
+f28b	4	vocab	Ⓦ 빈도 어휘	빈도 어휘 28 · 논증과 주장의 동사 (뒤)	infer ~ affirm · 추론·반박·입증의 동사	25	0	1525
+f29	4	idiom	Ⓦ 빈도 어휘	빈도 어휘 29 · 구동사 ⑥ 구어·미국식 (앞)	beef up ~ jack up · 감정·행동을 생생하게 말하기	25	0	1575
+f29b	4	idiom	Ⓦ 빈도 어휘	빈도 어휘 29 · 구동사 ⑥ 구어·미국식 (뒤)	kick back ~ shoot down · 돈·일정·반응의 말	25	0	1321
+f30	4	idiom	Ⓦ 빈도 어휘	빈도 어휘 30 · 관용구 업무·사회·논쟁 (앞)	a double-edged sword ~ get to the bottom of	25	0	1930
+f30b	4	idiom	Ⓦ 빈도 어휘	빈도 어휘 30 · 관용구 업무·사회·논쟁 (뒤)	go belly up ~ turn a blind eye	25	0	1594
+f31	4	vocab	Ⓦ 빈도 어휘	빈도 어휘 31 · 금융과 경영 (앞)	accountability ~ leverage · 자산·투자·경영의 말	25	0	1580
+f31b	4	vocab	Ⓦ 빈도 어휘	빈도 어휘 31 · 금융과 경영 (뒤)	liability ~ start-up · 위험·시장·수익의 말	25	0	1538
+f32	4	vocab	Ⓦ 빈도 어휘	빈도 어휘 32 · 과학과 연구 방법 (앞)	anomaly ~ mean · 실험·추론·통계의 말	25	0	1920
+f32b	4	vocab	Ⓦ 빈도 어휘	빈도 어휘 32 · 과학과 연구 방법 (뒤)	median ~ corollary · 통계·신뢰도·검증의 말	25	0	1522
+r104	4	read	⑨ 읽기 확장	읽기: The Woman Behind the Counter	중상급 본문 · 인터뷰(미국)	12	28	1091
+r105	4	read	⑨ 읽기 확장	읽기: Why Americans Tip	중상급 본문 · 설명문(사회·미국)	15	24	1169
+r106	4	read	⑨ 읽기 확장	읽기: Talking About the Weather	중상급 본문 · 수필·칼럼(미국)	13	24	1091
+g9	5	grammar	① 문체와 고급 문법	도치 ① 부정어가 앞에 올 때: Never have I seen ~	never, rarely, little · not only ~ but also · no sooner ~ than · only after, not until	10	12	3286
+g9b	5	grammar	① 문체와 고급 문법	도치 ② if 없는 조건, 장소를 앞에 두는 문장, 형용사를 앞에 두는 문장	Had I known · Should you need · Were it not for · Here comes the bus · On the hill stood · Strange as it may seem	10	13	3287
+g9c	5	grammar	① 문체와 고급 문법	강조 구문과 생략: It was John who ~, What I need is ~, I hope so	It is ~ that · What ~ is, All ~ is · 동사를 강조하는 do · so, not, to, do로 반복 피하기	10	13	3342
+g50	5	grammar	① 문체와 고급 문법	레지스터 ① 격식 어휘와 구어 어휘: buy와 purchase, look into와 investigate	네 가지 레지스터 · 구동사와 한 단어 동사 · 게르만계와 라틴계 어휘 · 연결어의 격식	12	12	3130
+g50b	5	grammar	① 문체와 고급 문법	레지스터 ② 문법으로 격식 바꾸기: We can't → We are unable to	축약과 생략 · 사람 주어와 비인칭·수동 · 명사화와 전치사 위치 · 격식이 곧 공손은 아니다	9	13	3139
+g51	5	grammar	① 문체와 고급 문법	학술 문체 ① 명사화: rose sharply → a sharp rise	동사를 명사로 · 부사를 형용사로 · this + 명사로 앞 내용 받기 · 지나친 명사화 피하기	10	12	3219
+g51b	5	grammar	① 문체와 고급 문법	학술 문체 ② 헤징과 비인칭: The results suggest that ~, It is believed that ~	확신을 증거에 맞추기 · 상관과 인과 구별 · It is argued that · be said to · 분야별 we의 쓰임	11	12	3036
+g52	5	grammar	① 문체와 고급 문법	에세이 쓰기 ① 논지문과 단락: 결론부터, 한 단락에 한 생각	서론의 hook·배경·논지문 · 좋은 논지문의 조건 · 본론 단락의 PEEL · 단락을 잇는 표현	10	10	3032
+g52b	5	grammar	① 문체와 고급 문법	에세이 쓰기 ② 반론, 결론, 그리고 문장 다듬기	반론 소개와 재반박 · 결론의 세 가지 일 · 병렬 구조 · 문장 길이의 리듬 · 군더더기 빼기	9	11	3110
+g53	5	grammar	① 문체와 고급 문법	법률 영어 읽기: shall, hereby, null and void	계약서의 shall·may·shall not · here-·there- 복합어 · 겹쳐 쓰는 말과 라틴어 · 긴 조항 풀어 읽기	11	11	3081
+g53b	5	grammar	① 문체와 고급 문법	공문 정형 표현과 Plain English: prior to → before	pursuant to, in accordance with, please be advised · 짧은 단어로 바꾸기 · 능동태와 you · 명사화 풀기	10	12	3458
+g54	5	grammar	① 문체와 고급 문법	수사 기법 ① 반복과 대구: 셋으로 나열하기, 나란히 놓기, 되풀이하기	3의 법칙 · 대구와 대조법 · 교차 대구 · 문두 반복·문미 반복·두운	9	12	2818
+g54b	5	grammar	① 문체와 고급 문법	수사 기법 ② 세기 조절: 수사 의문문, 완서법, 과장, let alone	답을 바라지 않는 질문 · not bad의 진짜 뜻 · a million times · 점층과 let alone, not so much A as B, if anything	10	13	3036
+g55	5	grammar	① 문체와 고급 문법	미국 영어와 영국 영어 ① 어휘와 철자: elevator와 lift, color와 colour	같은 것 다른 이름 · 뜻이 달라 오해를 부르는 말(pants, first floor, chips) · 철자 패턴 · 한 글 안에서 일관되게	11	12	2789
+g55b	5	grammar	① 문체와 고급 문법	미국 영어와 영국 영어 ② 문법·발음·말버릇: The team are, Have you got, Cheers	집합명사 · have got과 gotten · 현재완료 · 전치사 · r 발음과 t 발음 · cheers, fancy, awesome	11	13	2715
+v50	5	vocab	② 어휘와 표현	C1 추상 어휘	사고·평가·관계·변화를 말하는 고급 어휘와 연어	18	0	3893
+v51	5	vocab	② 어휘와 표현	구어와 속어	원어민의 일상 언어 — 이해 중심 · 쓸 때는 신중히	16	0	2651
+i3	5	idiom	② 어휘와 표현	영어 속담 (proverbs)	주제별 속담 30 · 한국 속담과의 대응	15	0	3285
+i4	5	idiom	② 어휘와 표현	셰익스피어와 성경에서 온 표현	영어 속에 살아 있는 고전 — 출처를 알면 보이는 것들	15	0	3401
+v52	5	vocab	② 어휘와 표현	문학 어휘와 고어	셰익스피어·성경·19세기 소설을 읽기 위한 어휘	16	0	2652
+c5	5	confuse	② 어휘와 표현	뉘앙스 유의어 ① 같은 성질, 다른 평가: slim과 skinny, famous와 notorious	몸과 외모 · 성격 (frugal과 stingy, confident와 arrogant) · 평판 (famous와 notorious) · 칭찬이 모욕이 되는 순간	11	13	2712
+c5b	5	confuse	② 어휘와 표현	뉘앙스 유의어 ② 태도가 담긴 동사: claim과 admit, glance와 stare	say 대신 쓰는 전달 동사 · 뉴스 동사가 드러내는 판단 · 시선의 길이와 감정 · 짝이 되는 전치사	13	13	3003
+c5c	5	confuse	② 어휘와 표현	뉘앙스 유의어 ③ 정도와 범위: change와 transform, important와 crucial, large와 vast	얼마나 바꾸나 · 얼마나 중요한가 · 무엇의 크기인가 · 유의어를 고르는 네 가지 기준	12	13	2949
+v53	5	vocab	② 어휘와 표현	학술 어휘와 논문 표현	Academic Word List 핵심 · 논문 구조별 정형 표현	16	0	3669
+r3	5	read	③ 읽기·듣기	읽기: On Being Wrong	고급 본문 · 에세이	0	9	1264
+r40	5	read	③ 읽기·듣기	시: Shakespeare, Sonnet 18 · Frost, "The Road Not Taken"	영시의 정수 — 운율·은유·초기 현대 영어	8	13	1093
+r41	5	read	③ 읽기·듣기	문학: Jane Austen, Pride and Prejudice (1813) — 첫머리	세계 문학의 가장 유명한 첫 문장 · 아이러니와 대화	8	12	1164
+r42	5	read	③ 읽기·듣기	칼럼: The Lost Art of Disagreeing Well	사색적 칼럼 · 추상 어휘와 양보 구문 (연습용 창작 글)	8	12	1041
+r43	5	read	③ 읽기·듣기	단편: The Lighthouse Keeper	창작 단편 (연습용) · 묘사·분사구문·절제된 감정	8	12	1041
+r44	5	read	③ 읽기·듣기	문학: Dickens, A Tale of Two Cities (1859) — 첫머리	대조와 반복의 수사 · 영문학의 가장 긴 첫 문장 중 하나	8	9	1001
+r45	5	read	③ 읽기·듣기	연설: Lincoln, The Gettysburg Address (1863)	272단어의 명연설 · 수사 기법 분석	8	11	1448
+p40	5	phrase	④ 고급 말하기	축사와 건배 (toasts and speeches)	결혼식 축사 · 송별사 · 감사 연설 · 건배의 틀	0	14	3205
+p41	5	phrase	④ 고급 말하기	고급 토론: 논증의 기술	전제 짚기 · 논리 오류 지적 · 양보와 재반박 · 품위 있는 마무리	0	12	2794
+p42	5	phrase	④ 고급 말하기	즉석 말하기와 어려운 질문 다루기	시간 벌기 · 우회 설명 · 질문 재구성 · 자기 수정	0	13	2745
+p43	5	phrase	④ 고급 말하기	영어 면접	자기소개 · 정형 질문 · STAR 기법 · 약점 질문 · 역질문	0	12	3080
+f33	5	vocab	Ⓦ 빈도 어휘	빈도 어휘 33 · 문어 동사 (앞)	abate ~ eschew · 완화·축적·억제의 C2 동사	25	0	1689
+f33b	5	vocab	Ⓦ 빈도 어휘	빈도 어휘 33 · 문어 동사 (뒤)	exacerbate ~ thwart · 악화·방해·철회의 C2 동사	25	0	1535
+f34	5	vocab	Ⓦ 빈도 어휘	빈도 어휘 34 · 뉘앙스 형용사 (앞)	aloof ~ furtive · 사람·태도·글을 섬세하게 묘사	25	0	1396
+f34b	5	vocab	Ⓦ 빈도 어휘	빈도 어휘 34 · 뉘앙스 형용사 (뒤)	gullible ~ sanguine · 성격·태도·분위기의 C2 형용사	25	0	1419
+f35	5	idiom	Ⓦ 빈도 어휘	빈도 어휘 35 · 구동사 ⑦ 논설·분석 (앞)	abide by ~ laugh off	25	0	1638
+f35b	5	idiom	Ⓦ 빈도 어휘	빈도 어휘 35 · 구동사 ⑦ 논설·분석 (뒤)	lay bare ~ weed out	25	0	1371
+f36	5	vocab	Ⓦ 빈도 어휘	빈도 어휘 36 · 격식 명사 (앞)	acumen ~ dogma · 태도·관계·부족의 C2 명사	25	0	1602
+f36b	5	vocab	Ⓦ 빈도 어휘	빈도 어휘 36 · 격식 명사 (뒤)	edict ~ predicament · 오류·정점·곤경의 C2 명사	25	0	1405
+f37	5	idiom	Ⓦ 빈도 어휘	빈도 어휘 37 · 비유 관용구 (앞)	a Pyrrhic victory ~ a bone of contention	25	0	1670
+f37b	5	idiom	Ⓦ 빈도 어휘	빈도 어휘 37 · 비유 관용구 (뒤)	a tall order ~ a shot in the dark	25	0	1511
+f38	5	idiom	Ⓦ 빈도 어휘	빈도 어휘 38 · 구동사 ⑧ 비격식·언쟁 (앞)	act out ~ fire up	25	0	1474
+f38b	5	idiom	Ⓦ 빈도 어휘	빈도 어휘 38 · 구동사 ⑧ 비격식·언쟁 (뒤)	flush out ~ scrape together	25	0	1246
+f39	5	vocab	Ⓦ 빈도 어휘	빈도 어휘 39 · 정치·법률 보도 (앞)	amnesty ~ insurgent · 선거·분쟁·범죄의 말	25	0	1567
+f39b	5	vocab	Ⓦ 빈도 어휘	빈도 어휘 39 · 정치·법률 보도 (뒤)	landslide ~ verdict · 재판·투표·외교의 말	25	0	1351
+f40	5	vocab	Ⓦ 빈도 어휘	빈도 어휘 40 · 문어 부사·전치 표현 (앞)	albeit ~ to the detriment of	25	0	1704
+f40b	5	vocab	Ⓦ 빈도 어휘	빈도 어휘 40 · 문어 부사·전치 표현 (뒤)	in retrospect ~ inherently	25	0	1588
+r107	5	read	⑨ 읽기 확장	읽기: Build the Sidewalks	고급 본문 · 의견문(미국)	15	30	1042
+r108	5	read	⑨ 읽기 확장	읽기: Two Nations, One Language	고급 본문 · 대담(영국·미국 영어)	15	31	1038

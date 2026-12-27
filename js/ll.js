@@ -1,8 +1,7 @@
-/* Lingua Atlas — core: 콘텐츠 등록, 상태 저장, 간격 반복(SRS), 문제 생성 */
+/* 외국어학습 — 콘텐츠 API(기존 Lingua Atlas 형식)·텍스트·음성·사전·문제 생성. 상태·복습은 state.js·fsrs.js */
 (function () {
   'use strict';
-  const LL = (window.LL = { courses: {}, order: ['en', 'ja', 'zh', 'es', 'ru'] });
-  const KEY = 'lingua.state.v1';
+  const LL = (window.LL = { courses: {}, order: ['en', 'ja', 'zh', 'es', 'ru', 'de'] });
 
   /* ---------- 콘텐츠 등록 ---------- */
   const lines = (s) => (s || '').split('\n').map((x) => x.trim()).filter(Boolean);
@@ -94,7 +93,7 @@
     });
   };
   /* 설명(body)에서 **표현**(한국어 뜻) 꼴로 소개된 말을 연습 항목(bx)으로 뽑는다. 과의 어휘와 겹치면 뺀다 */
-  const SCR = { ru: /[а-яё]/i, ja: /[\u3040-\u30ff\u4e00-\u9fff]/, zh: /[\u4e00-\u9fff]/, es: /[a-záéíóúñ]/i, en: /[a-z]/i };
+  const SCR = { ru: /[а-яё]/i, ja: /[\u3040-\u30ff\u4e00-\u9fff]/, zh: /[\u4e00-\u9fff]/, es: /[a-záéíóúñ]/i, en: /[a-z]/i, de: /[a-zäöüß]/i };
   const LABEL = /^(예|예외|주의|비교|참고|구어|문어|격식|비격식|속어|남성|여성|중성|단수|복수|스페인|중남미|멕시코|아르헨티나|영국|미국|대만|홍콩|관서|일부|강조|부정|긍정|명령|과거|현재|미래)$/;
   const bodyItems = (c) => {
     const lang = c.id, have = new Set();
@@ -151,65 +150,9 @@
   /* 복습 카드 종류: 기본(뜻 떠올리기) / p 한국어→외국어 쓰기 / c 예문 빈칸 / a 소리만 듣고 / q 문법 문제 */
   LL.CARDS = { rec: '뜻 떠올리기', prod: '한국어→외국어 쓰기·빈칸', quiz: '문법·어법 문제', sent: '예문 듣고 이해', audio: '단어 소리만 듣고 뜻' };
 
-  /* ---------- 상태 ---------- */
-  const def = () => ({
-    v: 1, lang: null, at: 0, L: {},
-    set: { sv: 2, goal: 30, rate: 1, ruby: true, rubyMode: 'all', pin: true, theme: 'auto', fs: 100, voice: {}, mixVoice: false,
-           kinds: ['mean', 'word', 'hear', 'dict', 'trans', 'order', 'cloze', 'quiz', 'compose', 'speak'], count: 15, limit: 0,
-           autoSrs: true, newCap: 20, cards: ['rec', 'prod', 'quiz', 'sent'], pass: 80 },
-  });
-  /* 예전 설정을 새 기본값으로 옮긴다 */
-  const migrate = (s) => {
-    const d = def().set; s.set = Object.assign(d, s.set);
-    if ((s.set.sv || 1) < 2) {
-      ['dict', 'speak', 'cloze'].forEach((k) => { if (!s.set.kinds.includes(k)) s.set.kinds.push(k); });
-      s.set.rubyMode = s.set.ruby === false ? 'off' : 'all'; s.set.sv = 2;
-    }
-    return s;
-  };
-  LL.load = () => {
-    try {
-      const s = JSON.parse(localStorage.getItem(KEY));
-      if (s && s.v === 1) return migrate(s);
-    } catch (e) {}
-    return def();
-  };
-  LL.S = LL.load();
-  LL.ls = (lang) => {
-    lang = lang || LL.S.lang;
-    const d = { done: {}, tried: {}, tests: {}, cando: {}, srs: {}, wrong: {}, marks: {}, notes: {}, custom: [], log: {}, lv: 1, seq: 0 };
-    const cur = LL.S.L[lang];
-    if (!cur) return (LL.S.L[lang] = d);
-    /* 같은 객체를 계속 돌려준다(최상위 값 대입이 사라지지 않도록) */
-    Object.keys(d).forEach((k) => { if (cur[k] === undefined) cur[k] = d[k]; });
-    return cur;
-  };
-  LL.save = (silent) => {
-    LL.S.at = Date.now();
-    try { localStorage.setItem(KEY, JSON.stringify(LL.S)); } catch (e) {}
-    if (!silent && LL.onSave) LL.onSave();
-  };
-  LL.replaceState = (s) => { LL.S = s; migrate(s); try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) {} };
-  LL.resetAll = () => { LL.S = def(); LL.save(); };
-
   /* ---------- 날짜·기록 ---------- */
   LL.dkey = (d) => { d = d || new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
   LL.day = () => Math.floor((Date.now() - new Date().getTimezoneOffset() * 6e4) / 864e5);
-  LL.logAnswer = (skill, ok) => {
-    const log = LL.ls().log, k = LL.dkey();
-    const e = (log[k] = log[k] || { n: 0, ok: 0, s: 0, by: {} });
-    e.n++; if (ok) e.ok++;
-    const b = (e.by[skill] = e.by[skill] || [0, 0]);
-    b[0]++; if (ok) b[1]++;
-  };
-  LL.logTime = (sec) => { const log = LL.ls().log, k = LL.dkey(); const e = (log[k] = log[k] || { n: 0, ok: 0, s: 0, by: {} }); e.s += Math.round(sec); };
-  LL.streak = () => {
-    const log = LL.ls().log; let n = 0; const d = new Date();
-    if (!(log[LL.dkey(d)] || {}).n) d.setDate(d.getDate() - 1);
-    while ((log[LL.dkey(d)] || {}).n) { n++; d.setDate(d.getDate() - 1); }
-    return n;
-  };
-
   /* ---------- 텍스트 ---------- */
   LL.plain = (t, lang) => { t = String(t).replace(/́/g, ''); if (lang === 'ja') t = t.replace(/\[[^\]]*\]/g, ''); return t; };
   LL.kana = (t) => String(t).replace(/[一-龯々〆ヶ]+\[([^\]]+)\]/g, '$1');
@@ -232,6 +175,11 @@
     if (a === LL.norm(LL.plain(target, lang))) return 2;
     if (lang === 'ja' && a === LL.norm(LL.kana(target))) return 2;
     if ((lang === 'es' || lang === 'ru') && LL.fold(input).replace(/ё/g, 'е') === LL.fold(LL.plain(target, lang)).replace(/ё/g, 'е')) return 1;
+    /* 독일어: 움라우트를 ae·oe·ue로, ß를 ss로 쓴 답은 정답으로 인정(1: 표기 안내), 움라우트를 빠뜨린 답도 안내와 함께 인정 */
+    if (lang === 'de') {
+      const de = (x) => LL.norm(x).replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss');
+      if (de(input) === de(LL.plain(target, lang)) || LL.fold(input).replace(/ß/g, 'ss') === LL.fold(LL.plain(target, lang)).replace(/ß/g, 'ss')) return 1;
+    }
     return 0;
   };
   LL.tokens = (t, lang) => {
@@ -266,7 +214,7 @@
     if (!LL.hasTTS()) { onend && onend(); return; }
     lang = lang || LL.S.lang;
     speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(LL.plain(text, lang).replace(/\s*[(（][^)）]*[)）]/g, ''));
+    const u = new SpeechSynthesisUtterance(LL.plain(text, lang).replace(/\s*[(（][^)）]*[)）]/g, '').replace(/[↘↗↑↓→⤴⤵]/g, '').replace(/^[^\s:：|]{1,14}\s*[:：]\s+/, ''));
     u.lang = LL.courses[lang].tts;
     const vs = LL.voices(lang), want = LL.S.set.voice[lang];
     const v = vs.find((x) => x.name === want) || (LL.S.set.mixVoice && vs.length > 1 ? vs[Math.floor(Math.random() * vs.length)] : null) || vs.find((x) => x.lang.replace('_', '-') === u.lang) || vs[0];
@@ -278,7 +226,7 @@
 
   /* ---------- 탭 사전: 모든 과의 표제어 색인 ---------- */
   const DIC = {};
-  LL.dkeyOf = (x, lang) => LL.plain(x, lang).toLowerCase().replace(/^(el|la|los|las|un|una|to|a|an|the)\s+/, '').replace(/[.!?¡¿,]/g, '').trim();
+  LL.dkeyOf = (x, lang) => LL.plain(x, lang).toLowerCase().replace(lang === 'de' ? /^(der|die|das|ein|eine|sich)\s+/ : /^(el|la|los|las|un|una|to|a|an|the)\s+/, '').replace(/[.!?¡¿,]/g, '').trim();
   LL.dict = (lang) => {
     if (DIC[lang]) return DIC[lang];
     const m = new Map(), put = (k, v) => { if (!k) return; const a = m.get(k) || []; if (!a.some((x) => x.t === v.t)) a.push(v); m.set(k, a); };
@@ -331,61 +279,6 @@
     return out;
   };
 
-  /* ---------- 간격 반복 ---------- */
-  LL.card = (ref) => LL.ls().srs[ref];
-  /* queue=true: 새 카드 대기열(하루 한도 안에서 하나씩 소개) */
-  LL.addCard = (ref, dueNow, queue) => {
-    const st = LL.ls(), s = st.srs;
-    if (!s[ref]) { s[ref] = { d: LL.day(), i: 0, e: 2.5, r: 0, l: 0 }; if (queue) { s[ref].n = 1; s[ref].a = ++st.seq; } }
-    else if (dueNow) { s[ref].d = LL.day(); delete s[ref].n; }
-    return s[ref];
-  };
-  LL.nextIv = (c, q) => {
-    if (q === 0) return 0;
-    if (q === 1) return Math.max(1, Math.round(c.i * 1.2));
-    if (q === 2) return c.r === 0 ? 1 : c.r === 1 ? 3 : Math.max(c.i + 1, Math.round(c.i * c.e));
-    return c.r === 0 ? 4 : Math.max(c.i + 2, Math.round(c.i * c.e * 1.3));
-  };
-  LL.grade = (ref, q) => {
-    const c = LL.addCard(ref);
-    if (c.n) { delete c.n; const log = LL.ls().log, k = LL.dkey(); const e = (log[k] = log[k] || { n: 0, ok: 0, s: 0, by: {} }); e.nw = (e.nw || 0) + 1; }
-    c.i = LL.nextIv(c, q);
-    if (q === 0) { c.l++; c.r = 0; c.e = Math.max(1.3, c.e - 0.2); }
-    else { c.r++; if (q === 1) c.e = Math.max(1.3, c.e - 0.15); if (q === 3) c.e += 0.15; }
-    c.d = LL.day() + c.i;
-    return c;
-  };
-  LL.queue = (lang) => {
-    lang = lang || LL.S.lang;
-    const s = LL.ls(lang).srs, t = LL.day(), rev = [], nw = [];
-    Object.keys(s).forEach((k) => { const c = s[k]; if (!LL.get(lang, k)) return; if (c.n) nw.push(k); else if (c.d <= t) rev.push(k); });
-    rev.sort((a, b) => s[a].d - s[b].d);
-    nw.sort((a, b) => s[a].a - s[b].a || (a.includes('>') ? 1 : 0) - (b.includes('>') ? 1 : 0));
-    const used = (LL.ls(lang).log[LL.dkey()] || {}).nw || 0;
-    return { rev, nw, left: Math.max(0, (LL.S.set.newCap || 0) - used) };
-  };
-  LL.due = (lang) => { const q = LL.queue(lang); return q.rev.concat(q.nw.slice(0, q.left)); };
-  /* 카드가 기르는 영역 (기록용) */
-  LL.cardSkill = (ref) => {
-    const m = ref.split('>')[1], ty = ref.split('>')[0].match(/:([a-z])\d+$/);
-    if (m === 'p' || m === 'c') return '쓰기';
-    if (m === 'a') return '듣기';
-    if (ty && ty[1] === 'q') return '문법';
-    if (ty && (ty[1] === 'e' || ty[1] === 'x')) return '읽기';
-    return '어휘';
-  };
-  /* 완료한 과의 항목을 새 카드 대기열에 넣는다 */
-  LL.autoCards = (lang, l) => {
-    const want = LL.S.set.cards || [], r = LL.refs(lang, l), out = [];
-    if (want.includes('rec')) r.i.forEach((x) => out.push(x));
-    if (want.includes('prod') && l.t !== 'script') r.i.forEach((x) => { const o = LL.get(lang, x + '>c'); out.push(x + (o ? '>c' : '>p')); });
-    if (want.includes('audio')) r.i.forEach((x) => out.push(x + '>a'));
-    if (want.includes('quiz')) r.q.forEach((x) => out.push(x));
-    if (want.includes('sent')) l.ex.forEach((e, n) => { if (e.k) out.push(l.id + ':e' + n + '>a'); });
-    const s = LL.ls(lang).srs; let n = 0;
-    out.forEach((x) => { if (!s[x]) { LL.addCard(x, false, true); n++; } });
-    return n;
-  };
   /* 예문 속 빈칸: 표제어(또는 그 활용형)가 예문에 있으면 {pre, ans, post, hint} */
   LL.cloze = (lang, it) => {
     const ex = it.ex, t = it.t;
@@ -541,9 +434,5 @@
       }
     }
     return LL.shuffle(out);
-  };
-  LL.next = (lang) => {
-    const c = LL.courses[lang], st = LL.ls(lang);
-    return c.lessons.find((l) => !st.done[l.id] && l.lv >= (st.lv || 1)) || c.lessons.find((l) => !st.done[l.id]);
   };
 })();
